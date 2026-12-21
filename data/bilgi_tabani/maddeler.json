@@ -1,0 +1,976 @@
+[
+  {
+    "id": "TKHK-3",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "3",
+    "fikra": null,
+    "baslik": "Tanımlar",
+    "metin": "MADDE 3- (1) Bu Kanunun uygulanmasında;\nd) Hizmet: Bir ücret veya menfaat karşılığında yapılan ya da yapılması taahhüt edilen mal sağlama dışındaki her türlü tüketici işleminin konusunu,\nh) Mal: Alışverişe konu olan; taşınır eşya, konut veya tatil amaçlı taşınmaz mallar ile elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri her türlü gayri maddi malları,\nı) Sağlayıcı: Kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye hizmet sunan ya da hizmet sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi,\ni) Satıcı: Kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye mal sunan ya da mal sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi,\nk) Tüketici: Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi,\nl) Tüketici işlemi: Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi,\nifade eder.",
+    "ozet": "Tüketici, ticari veya mesleki olmayan amaçlarla hareket eden kişidir. Tüketici işlemi, ticari veya mesleki amaçla hareket eden satıcı ya da sağlayıcı ile tüketici arasında kurulur; iki tüketici arasındaki satış bu tanıma girmez.",
+    "konular": [
+      "kapsam"
+    ],
+    "anahtar_kelimeler": [
+      "tüketici",
+      "satıcı",
+      "sağlayıcı",
+      "ticari",
+      "ikinci el",
+      "bireysel satış",
+      "şirket adına"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Yalnızca mal, hizmet, sağlayıcı, satıcı, tüketici ve tüketici işlemi bentleri alındı (diğer bentler kapsam dışı)."
+  },
+  {
+    "id": "TKHK-5-1",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "5",
+    "fikra": "1-3",
+    "baslik": "Tüketici sözleşmelerindeki haksız şartlar",
+    "metin": "MADDE 5- (1) Haksız şart; tüketiciyle müzakere edilmeden sözleşmeye dâhil edilen ve tarafların sözleşmeden doğan hak ve yükümlülüklerinde dürüstlük kuralına aykırı düşecek biçimde tüketici aleyhine dengesizliğe neden olan sözleşme şartlarıdır.\n(2) Tüketiciyle akdedilen sözleşmelerde yer alan haksız şartlar kesin olarak hükümsüzdür. Sözleşmenin haksız şartlar dışındaki hükümleri geçerliliğini korur. Bu durumda sözleşmeyi düzenleyen, kesin olarak hükümsüz sayılan şartlar olmasaydı diğer hükümlerle sözleşmeyi yapmayacak olduğunu ileri süremez.\n(3) Bir sözleşme şartı önceden hazırlanmış ve standart sözleşmede yer alması nedeniyle tüketici içeriğine etki edememişse, o sözleşme şartının tüketiciyle müzakere edilmediği kabul edilir. Sözleşmeyi düzenleyen, bir standart şartın münferiden müzakere edildiğini iddia ediyorsa bunu ispatla yükümlüdür. Sözleşmenin bütün olarak değerlendirilmesinden standart sözleşme olduğu sonucuna varılırsa, bu sözleşmedeki bir şartın belirli unsurlarının veya münferit bir hükmünün müzakere edilmiş olması, sözleşmenin kalan kısmına bu maddenin uygulanmasını engellemez.",
+    "ozet": "Tüketiciyle müzakere edilmeden konulan ve dürüstlük kuralına aykırı biçimde tüketici aleyhine dengesizlik yaratan şartlar haksızdır ve kesin olarak hükümsüzdür. Önceden hazırlanmış standart şartlar müzakere edilmemiş sayılır.",
+    "konular": [
+      "haksiz_sart"
+    ],
+    "anahtar_kelimeler": [
+      "haksız şart",
+      "iade yapılmaz",
+      "değişim yapılmaz",
+      "sözleşme maddesi",
+      "fişte yazıyor",
+      "standart sözleşme"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-5-4",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "5",
+    "fikra": "4-9",
+    "baslik": "Tüketici sözleşmelerindeki haksız şartlar",
+    "metin": "(4) Sözleşme şartlarının yazılı olması hâlinde, tüketicinin anlayabileceği açık ve anlaşılır bir dilin kullanılmış olması gerekir. Sözleşmede yer alan bir hükmün açık ve anlaşılır olmaması veya birden çok anlama gelmesi hâlinde; bu hüküm, tüketicinin lehine yorumlanır.\n(5) Faaliyetlerini, kanun veya yetkili makamlar tarafından verilen izinle yürütmekte olan kişi veya kuruluşların hazırladıkları sözleşmelere de niteliklerine bakılmaksızın bu madde hükümleri uygulanır.\n(6) Bir sözleşme şartının haksızlığı; sözleşme konusu olan mal veya hizmetin niteliği, sözleşmenin kuruluşunda var olan şartlar ve sözleşmenin diğer hükümleri veya haksız şartın ilgili olduğu diğer bir sözleşmenin hükümleri dikkate alınmak suretiyle sözleşmenin kuruluş anına göre belirlenir.\n(7) Sözleşme şartlarının haksızlığının takdirinde, bu şartlar açık ve anlaşılır bir dille yazılmış olmak koşuluyla, hem sözleşmeden doğan asli edim yükümlülükleri arasındaki hem de mal veya hizmetin piyasa değeri ile sözleşmede belirlenen fiyat arasındaki dengeye ilişkin bir değerlendirme yapılamaz.\n(8) Bakanlık, genel olarak kullanılmak üzere hazırlanmış sözleşmelerde yer alan haksız şartların, sözleşme metinlerinden çıkarılması veya kullanılmasının önlenmesi için gerekli tedbirleri alır.\n(9) Haksız şartların tespit edilmesi ve denetlenmesine ilişkin usul ve esaslar ile sınırlayıcı olmamak üzere haksız şart olduğu kabul edilen sözleşme şartları yönetmelikle belirlenir.",
+    "ozet": "Sözleşme şartları açık ve anlaşılır olmalıdır; belirsiz bir hüküm tüketici lehine yorumlanır. Haksızlık, sözleşmenin kurulduğu ana göre değerlendirilir.",
+    "konular": [
+      "haksiz_sart"
+    ],
+    "anahtar_kelimeler": [
+      "anlaşılmaz madde",
+      "küçük punto",
+      "tüketici lehine yorum",
+      "sözleşme dili"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-8",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "8",
+    "fikra": null,
+    "baslik": "Ayıplı mal",
+    "metin": "MADDE 8- (1) Ayıplı mal, tüketiciye teslimi anında, taraflarca kararlaştırılmış olan örnek ya da modele uygun olmaması ya da objektif olarak sahip olması gereken özellikleri taşımaması nedeniyle sözleşmeye aykırı olan maldır.\n(2) Ambalajında, etiketinde, tanıtma ve kullanma kılavuzunda, internet portalında ya da reklam ve ilanlarında yer alan özelliklerinden bir veya birden fazlasını taşımayan; satıcı tarafından bildirilen veya teknik düzenlemesinde tespit edilen niteliğe aykırı olan; muadili olan malların kullanım amacını karşılamayan, tüketicinin makul olarak beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren mallar da ayıplı olarak kabul edilir.\n(3) Sözleşmeye konu olan malın, sözleşmede kararlaştırılan süre içinde teslim edilmemesi veya montajının satıcı tarafından veya onun sorumluluğu altında gerçekleştirildiği durumlarda gereği gibi monte edilmemesi sözleşmeye aykırı ifa olarak değerlendirilir. Malın montajının tüketici tarafından yapılmasının öngörüldüğü hâllerde, montaj talimatındaki yanlışlık veya eksiklik nedeniyle montaj hatalı yapılmışsa, sözleşmeye aykırı ifa söz konusu olur.",
+    "ozet": "Sözleşmeye, ambalaj veya reklamdaki özelliklere uymayan ya da tüketicinin makul olarak beklediği faydayı sağlamayan mal ayıplıdır. Kararlaştırılan sürede teslim etmemek veya hatalı montaj da sözleşmeye aykırı ifadır.",
+    "konular": [
+      "ayipli_mal"
+    ],
+    "anahtar_kelimeler": [
+      "bozuk",
+      "arızalı",
+      "kusurlu",
+      "çalışmıyor",
+      "reklamdaki gibi değil",
+      "eksik parça",
+      "geç teslim"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-10",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "10",
+    "fikra": null,
+    "baslik": "İspat yükü",
+    "metin": "MADDE 10- (1) Teslim tarihinden itibaren altı ay içinde ortaya çıkan ayıpların, teslim tarihinde var olduğu kabul edilir. Bu durumda malın ayıplı olmadığının ispatı satıcıya aittir. Bu karine, malın veya ayıbın niteliği ile bağdaşmıyor ise uygulanmaz.\n(2) Tüketicinin, sözleşmenin kurulduğu tarihte ayıptan haberdar olduğu veya haberdar olmasının kendisinden beklendiği hâllerde, sözleşmeye aykırılık söz konusu olmaz. Bunların dışındaki ayıplara karşı tüketicinin seçimlik hakları saklıdır.\n(3) Satışa sunulacak ayıplı mal üzerine ya da ambalajına, üretici, ithalatçı veya satıcı tarafından tüketicinin kolaylıkla okuyabileceği şekilde malın ayıbına ilişkin açıklayıcı bilgiyi içeren bir etiket konulur. Bu etiketin tüketiciye verilmesi veya ayıba ilişkin açıklayıcı bilginin tüketiciye verilen fatura, fiş veya satış belgesi üzerinde açıkça gösterilmesi zorunludur. Teknik düzenlemesine uygun olmayan ürünler ise hiçbir şekilde piyasaya arz edilemez. Bu ürünlere, Ürünlere İlişkin Teknik Mevzuatın Hazırlanması ve Uygulanmasına Dair Kanun ve ilgili diğer mevzuat hükümleri uygulanır.",
+    "ozet": "Teslimden itibaren altı ay içinde ortaya çıkan ayıbın teslim anında var olduğu kabul edilir; malın ayıpsız olduğunu satıcı ispatlamalıdır.",
+    "konular": [
+      "ayipli_mal",
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "altı ay",
+      "ispat",
+      "kullanıcı hatası",
+      "satıcı kabul etmiyor",
+      "teslimden sonra bozuldu"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-11-1",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "11",
+    "fikra": "1-3",
+    "baslik": "Tüketicinin seçimlik hakları",
+    "metin": "MADDE 11- (1) Malın ayıplı olduğunun anlaşılması durumunda tüketici;\na) Satılanı geri vermeye hazır olduğunu bildirerek sözleşmeden dönme,\nb) Satılanı alıkoyup ayıp oranında satış bedelinden indirim isteme,\nc) Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme,\nç) İmkân varsa, satılanın ayıpsız bir misli ile değiştirilmesini isteme,\nseçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür.\n(2) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesi hakları üretici veya ithalatçıya karşı da kullanılabilir. Bu fıkradaki hakların yerine getirilmesi konusunda satıcı, üretici ve ithalatçı müteselsilen sorumludur. Üretici veya ithalatçı, malın kendisi tarafından piyasaya sürülmesinden sonra ayıbın doğduğunu ispat ettiği takdirde sorumlu tutulmaz.\n(3) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesinin satıcı için orantısız güçlükleri beraberinde getirecek olması hâlinde tüketici, sözleşmeden dönme veya ayıp oranında bedelden indirim haklarından birini kullanabilir. Orantısızlığın tayininde malın ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır.",
+    "ozet": "Ayıplı malda tüketici sözleşmeden dönme, bedelden indirim, ücretsiz onarım veya ayıpsız misliyle değişim haklarından birini seçebilir; satıcı bu tercihe uymak zorundadır. Onarım ve değişim üretici veya ithalatçıdan da istenebilir.",
+    "konular": [
+      "ayipli_mal",
+      "garanti_tamir",
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "iade",
+      "para iadesi",
+      "değişim",
+      "yenisiyle değiştirme",
+      "ücretsiz onarım",
+      "indirim",
+      "seçimlik haklar"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-11-4",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "11",
+    "fikra": "4-6",
+    "baslik": "Tüketicinin seçimlik hakları",
+    "metin": "(4) Ücretsiz onarım veya malın ayıpsız misli ile değiştirilmesi haklarından birinin seçilmesi durumunda bu talebin satıcıya, üreticiye veya ithalatçıya yöneltilmesinden itibaren azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde yerine getirilmesi zorunludur. Ancak, bu Kanunun 58 inci maddesi uyarınca çıkarılan yönetmelik eki listede yer alan mallara ilişkin, tüketicinin ücretsiz onarım talebi, yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir. Aksi hâlde tüketici diğer seçimlik haklarını kullanmakta serbesttir.\n(5) Tüketicinin sözleşmeden dönme veya ayıp oranında bedelden indirim hakkını seçtiği durumlarda, ödemiş olduğu bedelin tümü veya bedelden yapılan indirim tutarı derhâl tüketiciye iade edilir.\n(6) Seçimlik hakların kullanılması nedeniyle ortaya çıkan tüm masraflar, tüketicinin seçtiği hakkı yerine getiren tarafça karşılanır. Tüketici bu seçimlik haklarından biri ile birlikte 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu hükümleri uyarınca tazminat da talep edebilir.",
+    "ozet": "Onarım veya değişim talebi en geç otuz iş günü içinde yerine getirilmelidir (listedeki mallarda azami tamir süresi uygulanır); aksi hâlde tüketici diğer haklarını kullanabilir. İade veya indirim tutarı derhâl ödenir, masraflar hakkı yerine getiren tarafa aittir.",
+    "konular": [
+      "ayipli_mal",
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "otuz iş günü",
+      "onarım süresi",
+      "bedel iadesi",
+      "masraf",
+      "tazminat"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-12",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "12",
+    "fikra": null,
+    "baslik": "Zamanaşımı",
+    "metin": "MADDE 12- (1) Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir. Bu süre konut veya tatil amaçlı taşınmaz mallarda taşınmazın teslim tarihinden itibaren beş yıldır.\n(2) Bu Kanunun 10 uncu maddesinin üçüncü fıkrası saklı olmak üzere ikinci el satışlarda satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz.\n(3) Ayıp, ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz.",
+    "ozet": "Ayıplı maldan sorumluluk teslimden itibaren iki yıllık zamanaşımına tabidir (konutta beş yıl). İkinci el satışlarda satıcının sorumluluğu bir yıldan az olamaz; ayıp hileyle gizlenmişse zamanaşımı uygulanmaz.",
+    "konular": [
+      "ayipli_mal"
+    ],
+    "anahtar_kelimeler": [
+      "zamanaşımı",
+      "iki yıl",
+      "ikinci el",
+      "bir yıl",
+      "süre geçti",
+      "eski ürün"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-13",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "13",
+    "fikra": null,
+    "baslik": "Ayıplı hizmet",
+    "metin": "MADDE 13- (1) Ayıplı hizmet, sözleşmede belirlenen süre içinde başlamaması veya taraflarca kararlaştırılmış olan ve objektif olarak sahip olması gereken özellikleri taşımaması nedeniyle sözleşmeye aykırı olan hizmettir.\n(2) Hizmet sağlayıcısı tarafından bildirilen, internet portalında veya reklam ve ilanlarında yer alan özellikleri taşımayan ya da yararlanma amacı bakımından değerini veya tüketicinin ondan makul olarak beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren hizmetler ayıplıdır.",
+    "ozet": "Sözleşmede belirlenen sürede başlamayan, kararlaştırılan veya reklamda belirtilen özellikleri taşımayan, beklenen faydayı azaltan hizmet ayıplıdır.",
+    "konular": [
+      "ayipli_hizmet"
+    ],
+    "anahtar_kelimeler": [
+      "kötü hizmet",
+      "hizmet yapılmadı",
+      "kuru temizleme",
+      "tamirci",
+      "kuaför",
+      "söz verilen gibi değil"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-15-1",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "15",
+    "fikra": "1-2",
+    "baslik": "Tüketicinin seçimlik hakları",
+    "metin": "MADDE 15- (1) Hizmetin ayıplı ifa edildiği durumlarda tüketici, hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedelden indirim veya sözleşmeden dönme haklarından birini sağlayıcıya karşı kullanmakta serbesttir. Sağlayıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür. Seçimlik hakların kullanılması nedeniyle ortaya çıkan tüm masraflar sağlayıcı tarafından karşılanır. Tüketici, bu seçimlik haklarından biri ile birlikte Türk Borçlar Kanunu hükümleri uyarınca tazminat da talep edebilir.\n(2) Ücretsiz onarım veya hizmetin yeniden görülmesinin sağlayıcı için orantısız güçlükleri beraberinde getirecek olması hâlinde tüketici bu hakları kullanamaz. Orantısızlığın tayininde hizmetin ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır.",
+    "ozet": "Ayıplı hizmette tüketici hizmetin yeniden görülmesi, ücretsiz onarım, bedelden indirim veya sözleşmeden dönme haklarından birini seçebilir ve ayrıca tazminat isteyebilir; masraflar sağlayıcıya aittir.",
+    "konular": [
+      "ayipli_hizmet"
+    ],
+    "anahtar_kelimeler": [
+      "hizmetin yeniden yapılması",
+      "ücret iadesi",
+      "indirim",
+      "tazminat",
+      "zarar gördü",
+      "seçimlik haklar"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-15-3",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "15",
+    "fikra": "3-4",
+    "baslik": "Tüketicinin seçimlik hakları",
+    "metin": "(3) Tüketicinin sözleşmeden dönme veya ayıp oranında bedelden indirim hakkını seçtiği durumlarda, ödemiş olduğu bedelin tümü veya bedelden indirim yapılan tutar derhâl tüketiciye iade edilir.\n(4) Ücretsiz onarım veya hizmetin yeniden görülmesinin seçildiği hâllerde, hizmetin niteliği ve tüketicinin bu hizmetten yararlanma amacı dikkate alındığında, makul sayılabilecek bir süre içinde ve tüketici için ciddi sorunlar doğurmayacak şekilde bu talep sağlayıcı tarafından yerine getirilir. Her hâlükârda bu süre talebin sağlayıcıya yöneltilmesinden itibaren otuz iş gününü geçemez. Aksi takdirde tüketici diğer seçimlik haklarını kullanmakta serbesttir.",
+    "ozet": "İade veya indirim tutarı derhâl ödenir. Yeniden ifa veya onarım makul sürede ve her hâlde talepten itibaren otuz iş günü içinde yapılmalıdır; yapılmazsa tüketici diğer haklarını kullanabilir.",
+    "konular": [
+      "ayipli_hizmet"
+    ],
+    "anahtar_kelimeler": [
+      "otuz iş günü",
+      "ücret iadesi",
+      "yeniden yapılmadı",
+      "makul süre"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-16",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "16",
+    "fikra": null,
+    "baslik": "Zamanaşımı",
+    "metin": "MADDE 16- (1) Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı hizmetten sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, hizmetin ifası tarihinden itibaren iki yıllık zamanaşımına tabidir.\n(2) Ayıp, ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz.",
+    "ozet": "Ayıplı hizmetten sorumluluk hizmetin ifasından itibaren iki yıllık zamanaşımına tabidir; ayıp hileyle gizlenmişse zamanaşımı uygulanmaz.",
+    "konular": [
+      "ayipli_hizmet"
+    ],
+    "anahtar_kelimeler": [
+      "zamanaşımı",
+      "iki yıl",
+      "hizmet tarihi",
+      "süre geçti"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-48-1",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "48",
+    "fikra": "1-3",
+    "baslik": "Mesafeli sözleşmeler",
+    "metin": "MADDE 48- (1) Mesafeli sözleşme, satıcı veya sağlayıcı ile tüketicinin eş zamanlı fiziksel varlığı olmaksızın, mal veya hizmetlerin uzaktan pazarlanmasına yönelik olarak oluşturulmuş bir sistem çerçevesinde, taraflar arasında sözleşmenin kurulduğu ana kadar ve kurulduğu an da dâhil olmak üzere uzaktan iletişim araçlarının kullanılması suretiyle kurulan sözleşmelerdir.\n(2) Tüketici, mesafeli sözleşmeyi ya da buna karşılık gelen herhangi bir teklifi kabul etmeden önce ayrıntıları yönetmelikte belirlenen hususlarda ve siparişi onaylandığı takdirde ödeme yükümlülüğü altına gireceği konusunda açık ve anlaşılır şekilde satıcı veya sağlayıcı tarafından bilgilendirilir. Tüketicinin bilgilendirildiğine ilişkin ispat yükü satıcı veya sağlayıcıya aittir.\n(3) Satıcı veya sağlayıcı, tüketicinin siparişinin kendisine ulaştığı andan itibaren taahhüt edilen süre içinde edimini yerine getirir. (Değişik cümle:24/3/2022-7392/7 md.) Tüketicinin isteği veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler haricinde mal satışlarında bu süre her hâlükârda otuz günü geçemez. Satıcı veya sağlayıcının bu süre içinde edimini yerine getirmemesi durumunda tüketici sözleşmeyi feshedebilir.",
+    "ozet": "Mesafeli sözleşme, taraflar fiziksel olarak bir araya gelmeden uzaktan iletişim araçlarıyla kurulan sözleşmedir. Satıcı taahhüt ettiği sürede, mal satışlarında her durumda en geç otuz gün içinde teslim etmelidir; edmezse tüketici sözleşmeyi feshedebilir.",
+    "konular": [
+      "internet_alisverisi",
+      "kapsam"
+    ],
+    "anahtar_kelimeler": [
+      "internetten aldım",
+      "online sipariş",
+      "telefonla sipariş",
+      "teslim edilmedi",
+      "kargo gelmedi",
+      "otuz gün"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-48-4",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "48",
+    "fikra": "4",
+    "baslik": "Mesafeli sözleşmeler",
+    "metin": "(4) Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir. Cayma hakkının kullanıldığına dair bildirimin bu süre içinde satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir. Satıcı veya sağlayıcı, cayma hakkı konusunda tüketicinin bilgilendirildiğini ispat etmekle yükümlüdür. Tüketici, cayma hakkı konusunda gerektiği şekilde bilgilendirilmezse, cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir. Her hâlükârda bu süre cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer. Tüketici, cayma hakkı süresi içinde malın mutat kullanımı sebebiyle meydana gelen değişiklik ve bozulmalardan sorumlu değildir.",
+    "ozet": "Mesafeli sözleşmelerde tüketici on dört gün içinde gerekçe göstermeden ve ceza ödemeden cayabilir; bildirimin süre içinde gönderilmesi yeterlidir. Cayma hakkı konusunda bilgilendirilmeyen tüketici için süre bir yıla kadar uzar.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "cayma hakkı",
+      "on dört gün",
+      "beğenmedim",
+      "iade etmek istiyorum",
+      "gerekçesiz iade",
+      "vazgeçtim"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-52-1",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "52",
+    "fikra": "1-3",
+    "baslik": "Abonelik sözleşmeleri",
+    "metin": "MADDE 52- (1) Abonelik sözleşmesi, tüketicinin, belirli bir mal veya hizmeti sürekli veya düzenli aralıklarla edinmesini sağlayan sözleşmelerdir.\n(2) Yazılı veya mesafeli olarak kurulan bu sözleşmelerin bir nüshasının kâğıt üzerinde veya kalıcı veri saklayıcısı ile tüketiciye verilmesi zorunludur.\n(3) Belirli süreli abonelik sözleşmelerine sözleşmenin belirlenen süre kadar uzayacağına ilişkin hükümler konulamaz; ancak abonelik sözleşmesinin kurulmasından sonra, sözleşmenin sona ereceği tarihe kadar tüketicinin talepte bulunması veya onay vermesi hâlinde abonelik sözleşmesi uzatılabilir.",
+    "ozet": "Abonelik sözleşmesi, mal veya hizmetin sürekli ya da düzenli aralıklarla edinildiği sözleşmedir. Belirli süreli aboneliğe kendiliğinden uzama hükmü konulamaz; uzatma için tüketicinin talebi veya onayı gerekir.",
+    "konular": [
+      "abonelik"
+    ],
+    "anahtar_kelimeler": [
+      "abonelik",
+      "üyelik",
+      "otomatik yenileme",
+      "sözleşme uzatma",
+      "spor salonu",
+      "dergi aboneliği"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-52-4",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "52",
+    "fikra": "4-5",
+    "baslik": "Abonelik sözleşmeleri",
+    "metin": "(4) Tüketici, belirsiz süreli veya süresi bir yıldan daha uzun olan belirli süreli abonelik sözleşmesini herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin istediği zaman feshetme hakkına sahiptir. Süresi bir yıldan az olan belirli süreli abonelik sözleşmesinde satıcı veya sağlayıcı tarafından sözleşme koşullarında değişiklik yapılması hâlinde de tüketici sözleşmeyi feshedebilir. Fesih bildiriminin kâğıt üzerinde veya kalıcı veri saklayıcısı ile satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir. Satıcı veya sağlayıcı, abonelik sözleşmesinin feshi için sözleşmenin tesis edilmesini sağlayan yöntemden daha ağır koşullar içeren bir yöntem belirleyemez.\n(5) Satıcı veya sağlayıcı, tüketicinin aboneliğe son verme isteğini yönetmelikle belirlenen süreler içinde yerine getirmekle yükümlüdür. Aboneliğin belirlenen süreler içinde sona erdirilmediği durumlarda, bu sürelerin bitiminden itibaren mal veya hizmetten yararlanılmış olsa dahi, tüketiciden herhangi bir bedel talep edilemez. Satıcı veya sağlayıcı, fesih bildiriminin hüküm ifade etmesinden itibaren on beş gün içinde tüketici tarafından ödenmiş olan ücretin geri kalan kısmını kesinti yapmaksızın iade etmekle yükümlüdür.",
+    "ozet": "Belirsiz süreli veya bir yıldan uzun abonelik her zaman gerekçesiz ve cezasız feshedilebilir; fesih için kuruluştan daha ağır bir yöntem istenemez. Süresinde sonlandırılmayan abonelik için ücret istenemez, peşin ödenen kısım on beş gün içinde iade edilir.",
+    "konular": [
+      "abonelik"
+    ],
+    "anahtar_kelimeler": [
+      "iptal",
+      "fesih",
+      "üyelik iptali",
+      "iptal ettirmiyorlar",
+      "cezai şart",
+      "ücret iadesi",
+      "on beş gün"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-54",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "54",
+    "fikra": null,
+    "baslik": "Fiyat etiketi",
+    "metin": "MADDE 54- (1) Perakende satışa arz edilen malların veya ambalajlarının yahut kaplarının üzerine kolaylıkla görülebilir ve okunabilir şekilde tüketicinin ödeyeceği tüm vergiler dâhil satış fiyatı ve birim fiyatını gösteren, üretim yeri ve ayırıcı özelliklerini içeren etiket konulması; etiket konulması mümkün olmayan hâllerde aynı bilgileri kapsayan listelerin görülebilecek şekilde uygun yerlere asılması zorunludur. Hizmetlerin tarife ve fiyatlarını gösteren listeler de bu madde hükmüne göre düzenlenerek asılır.\n(2) Etiket, tarife ve fiyat listelerinde belirtilen fiyat ile kasa fiyatı arasında fark olması durumunda tüketici lehine olan fiyat uygulanır.\n(3) İndirimli satışa konu edilen mal veya hizmetlerin indirimli satış fiyatı, indirimden önceki fiyatı, tarife ve fiyat listeleri ile etiketlerinde gösterilir. İndirimli satışa konu edilen mal veya hizmetlerin indirimden önceki fiyattan daha düşük fiyatla satışa sunulduğunun ispatı satıcı veya sağlayıcıya aittir.\n(4) Bakanlık, belediyeler ve ilgili odalar, bu madde hükümlerinin uygulanması ve izlenmesine ilişkin işleri yürütmekle görevlidirler.\n(5) Etiket, tarife ve fiyat listeleri, indirimli satışlara ilişkin süre ile diğer uygulama usul ve esasları yönetmelikle belirlenir.",
+    "ozet": "Satıştaki mallarda vergiler dâhil fiyatı gösteren etiket zorunludur. Etiket veya listedeki fiyat ile kasa fiyatı farklıysa tüketici lehine olan fiyat uygulanır.",
+    "konular": [
+      "fiyat_farki"
+    ],
+    "anahtar_kelimeler": [
+      "etiket",
+      "raf fiyatı",
+      "kasa fiyatı",
+      "farklı fiyat",
+      "indirim",
+      "fiyat listesi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-56",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "56",
+    "fikra": null,
+    "baslik": "Garanti belgesi",
+    "metin": "MADDE 56- (1) Üretici ve ithalatçılar, tüketiciye yönelik üretilen veya ithal edilen mallar için içeriği yönetmelikle belirlenen bir garanti belgesi düzenlemek zorundadır. Bu belgenin tekemmül ettirilerek tüketiciye verilmesi sorumluluğu satıcıya aittir.\n(2) Garanti süresi malın teslim tarihinden itibaren başlamak üzere asgari iki yıldır. Ancak, özelliği nedeniyle bazı malların garanti şartları Bakanlıkça başka bir ölçü birimi ile belirlenebilir.\n(3) Tüketici bu Kanunun 11 inci maddesinde belirtilen seçimlik haklarından onarım hakkını kullanmışsa, malın garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde 11 inci maddede yer alan diğer seçimlik haklarını kullanabilir. Satıcı tüketicinin talebini reddedemez. Bu talebin yerine getirilmemesi durumunda satıcı, üretici ve ithalatçı müteselsilen sorumludur.\n(4) Hangi malların garanti belgesi ile satılmak zorunda olduğu ile diğer uygulama usul ve esasları yönetmelikle belirlenir.",
+    "ozet": "Garanti süresi teslimden itibaren en az iki yıldır. Onarım hakkını kullanan tüketici; mal garanti içinde tekrar arızalanırsa, azami tamir süresi aşılırsa veya tamir mümkün değilse diğer seçimlik haklarını kullanabilir ve satıcı bunu reddedemez.",
+    "konular": [
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "garanti",
+      "garanti belgesi",
+      "iki yıl",
+      "tekrar arızalandı",
+      "tamir edilemiyor",
+      "serviste bekliyor"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TKHK-68",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "68",
+    "fikra": null,
+    "baslik": "Başvuru",
+    "metin": "MADDE 68- (1) (Değişik cümle:24/3/2022-7392/13 md.) Tarafların İcra ve İflas Kanunundaki hakları saklı kalmak kaydıyla; değeri otuz bin Türk Lirasının altında bulunan uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.\n(2) Tüketici hakem heyetleri kendilerine yapılan başvuruları gereğini yapmak üzere kabul etmek zorundadır.\n(3) Başvurular, tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir. (Değişik cümle:24/3/2022-7392/13 md.) Tüketici hakem heyetinin bulunmadığı yerlerde ise başvurular o ilçe kaymakamlığına yapılabilir. (Ek cümle:24/3/2022-7392/13 md.) Yapılan bu başvurular, kaymakamlıklarca gereği yapılmak üzere Bakanlıkça belirlenen yetkili tüketici hakem heyetine iletilir.\n(4) Bu maddede belirtilen parasal sınırlar her takvim yılı başından itibaren geçerli olmak üzere, o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilan edilen yeniden değerleme oranında artırılarak uygulanır. Bu artışların hesabında bin Türk Lirasının küsuru dikkate alınmaz.\n(5) Bu madde tüketicilerin ilgili mevzuatına göre alternatif uyuşmazlık çözüm mercilerine başvurmasına engel değildir.",
+    "ozet": "Kanundaki parasal sınırın altındaki uyuşmazlıklarda tüketici hakem heyetine başvuru zorunludur, sınırın üstündekiler için hakem heyetine başvurulamaz. Başvuru tüketicinin yerleşim yerindeki veya işlemin yapıldığı yerdeki heyete yapılabilir; sınır her yıl yeniden belirlenir.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "hakem heyeti",
+      "şikayet",
+      "nereye başvurayım",
+      "parasal sınır",
+      "başvuru yeri"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Maddedeki 'otuz bin' TL taban tutardır; yıllık güncel sınır tebliğle ilan edilir (2026 için TEBLIG2026-3)."
+  },
+  {
+    "id": "TKHK-70",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "70",
+    "fikra": "1-3",
+    "baslik": "Karar ve karara itiraz",
+    "metin": "MADDE 70- (1) (Değişik cümle:24/3/2022-7392/14 md.) Tüketici hakem heyeti kararları tarafları bağlar. (Ek cümle:10/9/2014-6552/140 md.) Tüketici hakem heyetlerince vekâlet ücreti ödenmesine karar verilemez.\n(2) (Değişik cümle:24/3/2022-7392/14 md.) Tüketici hakem heyeti tarafından tebliği gereken evrakın taraflara veya vekillerine 213 sayılı Kanunun 107/A maddesi hükümlerine göre elektronik ortamda tebliği yapılır, bu kapsamda elektronik ortamda tebligat yapılamadığı durumlarda 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uygulanır. Tüketici hakem heyetinin kararları, İcra ve İflâs Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir.\n(3) Taraflar, tüketici hakem heyetinin kararlarına karşı tebliğ tarihinden itibaren iki hafta içinde tüketici hakem heyetinin veya tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir. İtiraz, tüketici hakem heyeti kararının icrasını durdurmaz. Ancak talep edilmesi şartıyla hâkim, tüketici hakem heyeti kararının icrasını tedbir yoluyla durdurabilir.",
+    "ozet": "Tüketici hakem heyeti kararları tarafları bağlar ve ilam gibi icra edilir. Kararlara tebliğden itibaren iki hafta içinde tüketici mahkemesine itiraz edilebilir.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "hakem heyeti kararı",
+      "itiraz",
+      "bağlayıcı",
+      "icra",
+      "karar uygulanmıyor"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Yeni Tüketici Hakem Heyetleri Yönetmeliği m.27/1 itiraz süresini 'on beş gün' olarak düzenler; uygulamada süre hesaplanmaz, yalnızca bilgi verilir."
+  },
+  {
+    "id": "TKHK-73",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "73",
+    "fikra": null,
+    "baslik": "Tüketici mahkemeleri",
+    "metin": "MADDE 73- (1) Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir.\n(2) Tüketici mahkemeleri nezdinde Bakanlık, tüketiciler ve tüketici örgütleri tarafından açılan davalar 2/7/1964 tarihli ve 492 sayılı Harçlar Kanununda düzenlenen harçlardan muaftır.\n(4) Tüketici mahkemelerinde görülecek davalar 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun Altıncı Kısım hükümlerine göre yürütülür.\n(5) Tüketici davaları, tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir.",
+    "ozet": "Tüketici işlemlerinden doğan davalara tüketici mahkemeleri bakar; tüketicinin açtığı davalar harçtan muaftır ve tüketici kendi yerleşim yerindeki mahkemede dava açabilir.",
+    "konular": [
+      "basvuru_yolu",
+      "kapsam"
+    ],
+    "anahtar_kelimeler": [
+      "tüketici mahkemesi",
+      "dava",
+      "harç",
+      "mahkemeye gitmek"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Birinci, ikinci, dördüncü ve beşinci fıkralar alındı."
+  },
+  {
+    "id": "TKHK-73A",
+    "kaynak": "6502 sayılı Tüketicinin Korunması Hakkında Kanun",
+    "kisa_ad": "TKHK",
+    "madde_no": "73/A",
+    "fikra": "1-2",
+    "baslik": "Dava şartı olarak arabuluculuk",
+    "metin": "MADDE 73/A- (Ek:22/7/2020-7251/59 md.)\n(1) Tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. Şu kadar ki, aşağıda belirtilen hususlarda dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz:\na) Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar\nb) Tüketici hakem heyeti kararlarına yapılan itirazlar\nc) 73 üncü maddenin altıncı fıkrasında belirtilen davalar\nç) 74 üncü maddede belirtilen davalar\nd) Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar\n(2) 7/6/2012 tarihli ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin onbirinci fıkrası tüketici aleyhine uygulanmaz.",
+    "ozet": "Tüketici mahkemesinde dava açmadan önce arabulucuya başvurmak dava şartıdır. Hakem heyetinin görevindeki uyuşmazlıklar ve hakem heyeti kararlarına itirazlar bu şartın dışındadır.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "arabulucu",
+      "arabuluculuk",
+      "dava şartı",
+      "mahkemeden önce"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-9",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "9",
+    "fikra": null,
+    "baslik": "Cayma hakkı",
+    "metin": "MADDE 9 – (1) Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir.\n(2) Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar. Ancak tüketici, sözleşmenin kurulmasından malın teslimine kadar olan süre içinde de cayma hakkını kullanabilir.\n(3) Cayma hakkı süresinin belirlenmesinde;\na) Tek sipariş konusu olup ayrı ayrı teslim edilen mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son malı teslim aldığı gün,\nb) Birden fazla parçadan oluşan mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son parçayı teslim aldığı gün,\nc) Belirli bir süre boyunca malın düzenli tesliminin yapıldığı sözleşmelerde, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin ilk malı teslim aldığı gün\nesas alınır.\n(4) Malın satıcı tarafından taşıyıcıya teslimi, tüketiciye yapılan teslim olarak kabul edilmez.\n(5) Mal teslimi ile hizmet ifasının birlikte yapıldığı sözleşmelerde, mal teslimine ilişkin cayma hakkı hükümleri uygulanır.",
+    "ozet": "Cayma süresi mal satışlarında malın tüketiciye teslim edildiği gün, hizmetlerde sözleşmenin kurulduğu gün başlar. Malın kargo şirketine verilmesi tüketiciye teslim sayılmaz.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "cayma süresi",
+      "teslim aldığım gün",
+      "kargoya verildi",
+      "on dört gün ne zaman başlar"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-11",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "11",
+    "fikra": null,
+    "baslik": "Cayma hakkının kullanımı",
+    "metin": "MADDE 11 – (1) Cayma hakkının kullanıldığına dair bildirimin cayma hakkı süresi dolmadan, yazılı olarak veya kalıcı veri saklayıcısı ile (Değişik ibare:RG-23/8/2022-31932) satıcı, sağlayıcı veya aracı hizmet sağlayıcıya yöneltilmesi yeterlidir.\n(2) Cayma hakkının kullanılmasında tüketici, EK’te yer alan formu kullanabileceği gibi cayma kararını bildiren açık bir beyanda da bulunabilir. Satıcı veya sağlayıcı, tüketicinin bu formu doldurabilmesi veya cayma beyanını gönderebilmesi için internet sitesi üzerinden seçenek de sunabilir. İnternet sitesi üzerinden tüketicilere cayma hakkı sunulması durumunda satıcı veya sağlayıcı, tüketicilerin iletmiş olduğu cayma taleplerinin kendilerine ulaştığına ilişkin teyit bilgisini tüketiciye derhal iletmek zorundadır.\n(3) Sesli iletişim yoluyla yapılan satışlarda, satıcı veya sağlayıcı, EK’te yer alan formu en geç mal teslimine veya hizmet ifasına kadar tüketiciye göndermek zorundadır. Tüketici bu tür satışlarda da cayma hakkını kullanmak için bu formu kullanabileceği gibi, ikinci fıkradaki yöntemleri de kullanabilir.\n(4) Bu maddede geçen cayma hakkının kullanımına ilişkin ispat yükümlülüğü tüketiciye aittir.",
+    "ozet": "Cayma bildiriminin süre dolmadan yazılı olarak veya kalıcı veri saklayıcısıyla (ör. e-posta) satıcıya iletilmesi yeterlidir. Ekteki form ya da açık bir beyan kullanılabilir; bildirimi ispat yükü tüketicidedir.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "cayma bildirimi",
+      "cayma formu",
+      "e-posta ile bildirim",
+      "nasıl iade ederim"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-12-1",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "12",
+    "fikra": "1-2",
+    "baslik": "Satıcı veya sağlayıcının yükümlülükleri",
+    "metin": "(1) Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür. Ancak tüketicinin malı, iade için öngörülenin haricinde bir taşıyıcı ile iade etmesi durumunda söz konusu yükümlülük malın satıcıya ulaştığı tarihten itibaren başlar. Platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, teslim sonrası bedelin satıcıya aktarıldığı durum hariç olmak üzere bu fıkrada belirtilen ödemelerin tüketiciye iade edilmesinden satıcı ile birlikte müteselsilen sorumludur.\n(2) Malın tesliminden önce cayma hakkının kullanılması durumunda satıcı ile platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, cayma hakkının kullanıldığına ilişkin bildirimin kendisine ulaştığı tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür.",
+    "ozet": "Satıcı, iade edilen mal anlaşmalı taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde teslim masrafları dâhil tüm ödemeleri iade etmelidir. Mal teslimden önce caymada süre bildirim tarihinden başlar.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "para iadesi",
+      "iade ne zaman",
+      "on dört gün",
+      "kargo ücreti iadesi",
+      "iade yapılmadı"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-12-5",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "12",
+    "fikra": "5",
+    "baslik": "Satıcı veya sağlayıcının yükümlülükleri",
+    "metin": "(5) (Değişik:RG-24/5/2025-32909) Cayma hakkının kullanımında, 5 inci maddenin birinci fıkrasının (g) bendi kapsamında, satıcının iade için belirttiği taşıyıcı aracılığıyla malın geri gönderilmesi halinde, tüketici iadeye ilişkin masraflardan sorumlu tutulamaz. Satıcının ön bilgilendirmede iade için herhangi bir taşıyıcıyı belirtmediği durumda ise tüketiciden iade masrafına ilişkin herhangi bir bedel talep edilemez. İade için ön bilgilendirmede belirtilen taşıyıcının, tüketicinin bulunduğu yerde şubesinin olmaması durumunda satıcı, ilave hiçbir masraf talep etmeksizin iade edilmek istenen malın tüketiciden alınmasını sağlamakla yükümlüdür. Platform üzerinden kurulan mesafeli sözleşmelerde ise iade için öngörülen taşıyıcıya ilişkin bilgiye ön bilgilendirmede yer verilmemesi ya da belirtilen taşıyıcının tüketicinin bulunduğu yerde şubesinin olmaması aracı hizmet sağlayıcıdan kaynaklanıyorsa söz konusu masraf ve yükümlülükler aracı hizmet sağlayıcı tarafından karşılanmak zorundadır.",
+    "ozet": "Satıcının ön bilgilendirmede belirttiği taşıyıcıyla gönderilen iadelerde tüketici iade masrafından sorumlu tutulamaz; taşıyıcı belirtilmemişse de iade masrafı istenemez.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "iade kargo ücreti",
+      "iade masrafı",
+      "kargo parası istendi",
+      "anlaşmalı kargo"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-13",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "13",
+    "fikra": null,
+    "baslik": "Tüketicinin yükümlülükleri",
+    "metin": "MADDE 13 – (1) Satıcı veya sağlayıcı malı kendisinin geri alacağına dair bir teklifte bulunmadıkça, tüketici cayma hakkını kullandığına ilişkin bildirimi yönelttiği tarihten itibaren on (Ek ibare:RG-23/8/2022-31932) dört gün içinde malı satıcı veya sağlayıcıya ya da yetkilendirmiş olduğu kişiye geri göndermek zorundadır.\n(2) Tüketici, cayma süresi içinde malı, işleyişine, teknik özelliklerine ve kullanım talimatlarına uygun bir şekilde kullandığı takdirde meydana gelen değişiklik ve bozulmalardan sorumlu değildir.",
+    "ozet": "Cayan tüketici, bildirimden itibaren on dört gün içinde malı geri göndermelidir. Malı kullanım talimatına uygun kullanmaktan doğan değişiklik ve bozulmalardan sorumlu değildir.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "ürünü geri gönderme",
+      "kullandım",
+      "kutusunu açtım",
+      "on dört gün içinde gönder"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-15",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "15",
+    "fikra": null,
+    "baslik": "Cayma hakkının istisnaları",
+    "metin": "MADDE 15 – (1) Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz:\nb) Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler.\nc) Çabuk bozulabilen veya son kullanma tarihi geçebilecek malların teslimine ilişkin sözleşmeler.\nç) Tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olan mallardan; iadesi sağlık ve hijyen açısından uygun olmayanların teslimine ilişkin sözleşmeler.\nd) Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler.\ne) Malın tesliminden sonra ambalaj, bant, mühür, paket gibi koruyucu unsurları açılmış olması halinde maddi ortamda sunulan kitap, dijital içerik ve bilgisayar sarf malzemelerine ilişkin sözleşmeler.\nf) Abonelik sözleşmesi kapsamında sağlananlar dışında, gazete ve dergi gibi süreli yayınların teslimine ilişkin sözleşmeler.\ng) Belirli bir tarihte veya dönemde yapılması gereken, konaklama, eşya taşıma, araba kiralama, yiyecek-içecek tedariki ve eğlence veya dinlenme amacıyla yapılan boş zamanın değerlendirilmesine ilişkin sözleşmeler.\nğ) Elektronik ortamda anında ifa edilen hizmetler veya tüketiciye anında teslim edilen gayrimaddi mallara ilişkin sözleşmeler.\nh) Cayma hakkı süresi sona ermeden önce, tüketicinin onayı ile ifasına başlanan hizmetlere ilişkin sözleşmeler.",
+    "ozet": "Kişiye özel hazırlanan, çabuk bozulan, hijyen gereği ambalajı açılmış, anında ifa edilen dijital içerik gibi mallarda ve belirli tarihte yapılacak konaklama, ulaşım, eğlence hizmetlerinde cayma hakkı yoktur.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "cayma yok",
+      "iade edilemez ürün",
+      "kişiye özel",
+      "hijyen",
+      "ambalajı açılmış",
+      "dijital içerik",
+      "uçak bileti otel"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "(b)–(h) bentleri alındı; (a) bendi (finansal piyasalara bağlı fiyat) konu dışı olduğundan alınmadı. (ı), (j), (k) bentleri Danıştay Onuncu Dairesinin 6/5/2026 tarihli kararıyla iptal edilmiş, (i) bendi mülga olduğundan alınmadı."
+  },
+  {
+    "id": "MSY-16",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "16",
+    "fikra": "1-3",
+    "baslik": "Sözleşmenin ifası ve teslimat",
+    "metin": "MADDE 16 – (1) (Değişik:RG-23/8/2022-31932) Satıcı veya sağlayıcı, tüketicinin siparişinin kendisine ulaştığı tarihten itibaren taahhüt ettiği süre içinde edimini yerine getirmek zorundadır. Tüketicinin isteği veya kişisel ihtiyaçları doğrultusunda hazırlanan mallara ilişkin sözleşmeler haricinde mal satışlarında bu süre her halükarda otuz günü geçemez.\n(2) Satıcı veya sağlayıcının birinci fıkrada yer alan yükümlülüğünü yerine getirmemesi durumunda, tüketici sözleşmeyi feshedebilir.\n(3) Sözleşmenin feshi durumunda, satıcı veya sağlayıcı, varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri fesih bildiriminin kendisine ulaştığı tarihten itibaren on dört gün içinde tüketiciye 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun 1 inci maddesine göre belirlenen kanuni faiziyle birlikte geri ödemek ve varsa tüketiciyi borç altına sokan tüm kıymetli evrak ve benzeri belgeleri iade etmek zorundadır.",
+    "ozet": "Satıcı taahhüt ettiği sürede, mal satışında en geç otuz günde teslim etmelidir; etmezse tüketici sözleşmeyi feshedebilir ve ödemeler fesih bildiriminden itibaren on dört gün içinde kanuni faiziyle iade edilir.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "sipariş gelmedi",
+      "teslimat gecikti",
+      "otuz gün",
+      "sipariş iptal",
+      "faiz",
+      "fesih"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "MSY-17",
+    "kaynak": "Mesafeli Sözleşmeler Yönetmeliği",
+    "kisa_ad": "MSY",
+    "madde_no": "17",
+    "fikra": null,
+    "baslik": "Zarardan sorumluluk",
+    "metin": "MADDE 17 – (1) Satıcı, malın tüketici ya da tüketicinin taşıyıcı dışında belirleyeceği üçüncü bir kişiye teslimine kadar oluşan kayıp ve hasarlardan sorumludur.\n(2) Tüketicinin, satıcının belirlediği taşıyıcı dışında başka bir taşıyıcı ile malın gönderilmesini talep etmesi durumunda, malın ilgili taşıyıcıya tesliminden itibaren oluşabilecek kayıp ya da hasardan satıcı sorumlu değildir.",
+    "ozet": "Malın tüketiciye teslimine kadar oluşan kayıp ve hasardan satıcı sorumludur. Tüketici satıcının belirlediğinden başka bir taşıyıcı isterse taşıyıcıya teslimden sonraki hasardan satıcı sorumlu olmaz.",
+    "konular": [
+      "internet_alisverisi"
+    ],
+    "anahtar_kelimeler": [
+      "kargo hasarlı",
+      "kırık geldi",
+      "kayboldu",
+      "kargoda zarar",
+      "paket ezik"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "FEY-10",
+    "kaynak": "Fiyat Etiketi Yönetmeliği",
+    "kisa_ad": "FEY",
+    "madde_no": "10",
+    "fikra": null,
+    "baslik": "Malın veya hizmetin satış fiyatı",
+    "metin": "MADDE 10 – (1) Malın satış fiyatı ile kasa fiyatı arasında fark olması durumunda tüketici lehine olan fiyat uygulanır.\n(2) Bir malın veya hizmetin miktar, sayı, ebat ve benzeri farklı birimlerden satışı yapıldığı takdirde, her birime uygulanan fiyatlar, etiketlerde, tarife ve fiyat listelerinde ayrı ayrı gösterilir.",
+    "ozet": "Malın etiketteki satış fiyatı ile kasa fiyatı farklıysa tüketici lehine olan fiyat uygulanır.",
+    "konular": [
+      "fiyat_farki"
+    ],
+    "anahtar_kelimeler": [
+      "kasada farklı fiyat",
+      "raf etiketi",
+      "yüksek fiyat çıktı",
+      "fiyat farkı"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19819&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "ASY-22",
+    "kaynak": "Abonelik Sözleşmeleri Yönetmeliği",
+    "kisa_ad": "ASY",
+    "madde_no": "22",
+    "fikra": null,
+    "baslik": "Sözleşmenin feshi",
+    "metin": "MADDE 22 – (1) Tüketici, belirsiz süreli veya süresi bir yıl ve daha uzun olan belirli süreli abonelik sözleşmesini herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin istediği zaman feshetme hakkına sahiptir.\n(2) Süresi bir yıldan az olan belirli süreli abonelik sözleşmesinde satıcı veya sağlayıcı tarafından sözleşme koşullarında değişiklik yapılması halinde veya tüketicinin hizmetten yararlanmasına engel olabilecek geçerli bir sebebin varlığı halinde tüketici sözleşmeyi feshedebilir.\n(3) Tüketicinin taahhütlü aboneliğini süresinden önce feshetmesi halinde, 16 ncı madde hükmü uygulanır.\n(4) Satıcı veya sağlayıcı, abonelik sözleşmesinin feshedilmesi ile ilgili bildirim ve taleplere ilişkin işlemleri yerine getirmek üzere gerekli tedbirleri almak ve gerektiğinde uygun bir sistem kurup bu sistemi kesintisiz olarak açık tutmakla yükümlüdür.",
+    "ozet": "Tüketici belirsiz süreli veya bir yıl ve daha uzun belirli süreli aboneliği gerekçesiz ve cezasız istediği zaman feshedebilir. Taahhütlü aboneliğin erken feshinde yönetmeliğin 16. maddesi uygulanır.",
+    "konular": [
+      "abonelik"
+    ],
+    "anahtar_kelimeler": [
+      "abonelik iptali",
+      "üyelik fesih",
+      "taahhüt",
+      "bir yıl",
+      "gerekçesiz fesih"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20480&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "ASY-24",
+    "kaynak": "Abonelik Sözleşmeleri Yönetmeliği",
+    "kisa_ad": "ASY",
+    "madde_no": "24",
+    "fikra": null,
+    "baslik": "Fesih talebinin yerine getirilme süresi",
+    "metin": "MADDE 24 – (1) Diğer mevzuatta tüketici lehine olan süreler saklı kalmak kaydıyla, satıcı veya sağlayıcı, tüketicinin fesih talebini, bildirimin kendisine ulaştığı tarihten itibaren en geç yedi gün içerisinde yerine getirmekle yükümlüdür.\n(2) Tüketicinin fesih talebinin yerine getirilme süresi günlük süreli yayınlarda on beş gün; haftalık süreli yayınlarda bir ay; aylık süreli yayınlarda ise üç aydır. Daha uzun süreli yayınlarda ise, bildirimden sonraki ilk yayını müteakiben fesih bildirimi hüküm ifade eder.",
+    "ozet": "Satıcı veya sağlayıcı fesih talebini, bildirimin kendisine ulaştığı tarihten itibaren en geç yedi gün içinde yerine getirmelidir (süreli yayınlarda farklı süreler vardır).",
+    "konular": [
+      "abonelik"
+    ],
+    "anahtar_kelimeler": [
+      "iptal ne zaman",
+      "yedi gün",
+      "fesih süresi",
+      "hâlâ ücret alıyorlar"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20480&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "GBY-6",
+    "kaynak": "Garanti Belgesi Yönetmeliği",
+    "kisa_ad": "GBY",
+    "madde_no": "6",
+    "fikra": null,
+    "baslik": "Garanti süresi",
+    "metin": "MADDE 6 – (1) Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır.\n(2) Garanti süresinin başka bir ölçü birimi ile belirlenmiş olması halinde, malın üzerinde bu ölçü biriminin tespitine yönelik bir düzeneğin bulunması veya yapısının bu değerin tespitine uygun olması gerekir. Aksi halde garanti süresinin asgari iki yıl olduğu kabul edilir.\n(3) Malın arızalanması durumunda, tamirde geçen süre garanti süresine eklenir.",
+    "ozet": "Garanti süresi malın teslim tarihinden başlar ve en az iki yıldır. Tamirde geçen süre garanti süresine eklenir.",
+    "konular": [
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "garanti süresi",
+      "iki yıl",
+      "tamirde geçen süre",
+      "garanti bitti mi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19782&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "GBY-9",
+    "kaynak": "Garanti Belgesi Yönetmeliği",
+    "kisa_ad": "GBY",
+    "madde_no": "9",
+    "fikra": null,
+    "baslik": "Tüketicinin diğer hakları",
+    "metin": "MADDE 9 – (1) Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın;\na) Garanti süresi içinde tekrar arızalanması,\nb) Tamiri için gereken azami sürenin aşılması,\nc) Tamirinin mümkün olmadığının, yetkili servis istasyonu, satıcı, üretici veya ithalatçı tarafından bir raporla belirlenmesi,\ndurumlarında; tüketici malın bedel iadesini, ayıp oranında bedel indirimini veya imkan varsa malın ayıpsız misli ile değiştirilmesini satıcıdan talep edebilir. Satıcı, tüketicinin talebini reddedemez. Bu talebin yerine getirilmemesi durumunda satıcı, üretici ve ithalatçı müteselsilen sorumludur.\n(2) Malın ayıpsız misli ile değiştirilmesinin satıcı için orantısız güçlükleri beraberinde getirecek olması halinde tüketici, sözleşmeden dönme veya ayıp oranında bedelden indirim haklarından birini kullanabilir. Orantısızlığın tayininde malın ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır.\n(3) Tüketicinin sözleşmeden dönme veya ayıp oranında bedelden indirim hakkını seçtiği durumlarda, satıcı, malın bedelinin tümünü veya bedelden yapılan indirim tutarını derhal tüketiciye iade etmek zorundadır.",
+    "ozet": "Ücretsiz onarım hakkını kullanan tüketici; mal garanti içinde tekrar arızalanırsa, azami tamir süresi aşılırsa veya tamirin mümkün olmadığı raporla belirlenirse bedel iadesi, indirim veya değişim isteyebilir; satıcı reddedemez.",
+    "konular": [
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "sürekli bozuluyor",
+      "tekrar arıza",
+      "tamir olmuyor",
+      "yenisini istiyorum",
+      "para iadesi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19782&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Birinci, ikinci ve üçüncü fıkralar alındı."
+  },
+  {
+    "id": "SSHY-10-4",
+    "kaynak": "Satış Sonrası Hizmetler Yönetmeliği",
+    "kisa_ad": "SSHY",
+    "madde_no": "10",
+    "fikra": "4",
+    "baslik": "Servis istasyonlarının sorumlulukları",
+    "metin": "(4) (Değişik:RG-12/2/2020-31037) Kullanım ömrü süresince, malın yetkili servis istasyonlarındaki bakım ve onarım süresi azami tamir süresini geçemez. Bu süre, garanti süresi içerisinde mala ilişkin arızanın yetkili servis istasyonuna veya satıcıya bildirimi tarihinde, garanti süresi dışında ise malın yetkili servis istasyonuna teslim tarihinden itibaren başlar. Tüketici arıza bildirimini; telefon, faks, e-posta, iadeli taahhütlü mektup ve benzeri bir yolla yapabilir. Uyuşmazlık halinde bildirime ilişkin ispat yükümlülüğü tüketiciye aittir. Satış sonrası hizmetlere ilişkin olarak tüketicilerin iletişime geçebilmesi için üretici veya ithalatçı tarafından bir telefon hattı tahsis edilmesi durumunda, bu hat ile ilgili olarak üretici veya ithalatçı olağan ücret tarifesinden daha yüksek bir tarife seçemez.",
+    "ozet": "Malın yetkili serviste onarım süresi azami tamir süresini geçemez. Garanti içinde bu süre arızanın servise veya satıcıya bildirildiği tarihte başlar.",
+    "konular": [
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "servis süresi",
+      "azami tamir süresi",
+      "serviste bekliyor",
+      "arıza bildirimi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19783&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Azami tamir süreleri ürün grubuna göre yönetmeliğin ekli listesinde yer alır; liste bilgi tabanına alınmadı."
+  },
+  {
+    "id": "SSHY-14-3",
+    "kaynak": "Satış Sonrası Hizmetler Yönetmeliği",
+    "kisa_ad": "SSHY",
+    "madde_no": "14",
+    "fikra": "3-4",
+    "baslik": "Üretici, ithalatçı ve satıcının sorumluluğu",
+    "metin": "(3) (Değişik:RG-12/2/2020-31037) Tanıtma ve kullanma kılavuzunda yer alan hususlara aykırı kullanımlar hariç olmak üzere üretici, ithalatçı veya satıcılar garanti süresi içerisinde tüketicilerden nakliye, posta, kargo veya servis elemanlarının ulaşım gideri gibi herhangi bir ücret talep edemez.\n(4) Malın garanti süresi içerisinde yetkili servis istasyonuna veya satıcıya tesliminden itibaren arızasının on iş günü içerisinde giderilememesi halinde, üretici veya ithalatçının; malın tamiri tamamlanıncaya kadar, benzer özelliklere sahip başka bir malı tüketicinin kullanımına tahsis etmesi zorunludur. Benzer özelliklere sahip başka bir malın tüketici tarafından istenmemesi halinde üretici veya ithalatçılar bu yükümlülükten kurtulur. Buna ilişkin ispat yükümlülüğü üretici veya ithalatçıya aittir.",
+    "ozet": "Garanti süresinde tüketiciden nakliye, kargo veya servis ulaşım ücreti istenemez. Arıza on iş günü içinde giderilmezse üretici veya ithalatçı tamir bitene kadar benzer özellikte bir malı tüketiciye vermek zorundadır.",
+    "konular": [
+      "garanti_tamir"
+    ],
+    "anahtar_kelimeler": [
+      "yedek cihaz",
+      "ikame",
+      "on iş günü",
+      "kargo ücreti istendi",
+      "servis ücreti"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19783&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "THHY-6",
+    "kaynak": "Tüketici Hakem Heyetleri Yönetmeliği",
+    "kisa_ad": "THHY",
+    "madde_no": "6",
+    "fikra": null,
+    "baslik": "Görev alanı",
+    "metin": "MADDE 6- (1) Tüketici hakem heyetleri, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin başvuruları karara bağlamakla görevlidir.\n(2) Tarafların 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunundaki hakları saklı kalmak kaydıyla; değeri otuz bin Türk Lirasının altında bulunan uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur. Bu değer ve üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.\n(3) Tüketici hakem heyetine yapılacak başvurularda, başvuru tarihindeki parasal sınır dikkate alınır.\n(4) Başvurunun, tek bir uyuşmazlıkla ilgili olması ve uyuşmazlık konusunun bu maddede belirtilen parasal sınırı aşması halinde, sınırı aşan kısımdan feragat edilerek tüketici hakem heyetine başvuru yapılabilir. Parasal sınırı aşan kısım için tekrar tüketici hakem heyetine başvuru yapılamaz.\n(5) Bu maddede belirtilen parasal sınır her takvim yılı başından itibaren geçerli olmak üzere, o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilan edilen yeniden değerleme oranında arttırılarak uygulanır. Bu artışın hesabında bin Türk Lirasının küsuru dikkate alınmaz.\n(6) Tüketici hakem heyetleri, görev ve yetki alanına giren başvuruları gereğini yapmak üzere kabul etmek zorundadır.\n(7) Bu madde tüketicilerin ilgili mevzuatına göre alternatif uyuşmazlık çözüm mercilerine başvurmasına engel değildir.",
+    "ozet": "Hakem heyetleri parasal sınırın altındaki tüketici uyuşmazlıklarına bakar; başvuru tarihindeki sınır esas alınır. Sınırı aşan tek uyuşmazlıkta aşan kısımdan feragat edilerek başvurulabilir.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "hakem heyeti görev",
+      "parasal sınır",
+      "sınırı aşan kısım",
+      "feragat",
+      "başvuru tarihi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39730&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "Maddedeki 'otuz bin' TL taban tutardır; yıllık güncel sınır tebliğle ilan edilir."
+  },
+  {
+    "id": "THHY-11",
+    "kaynak": "Tüketici Hakem Heyetleri Yönetmeliği",
+    "kisa_ad": "THHY",
+    "madde_no": "11",
+    "fikra": "1-4",
+    "baslik": "Başvuru",
+    "metin": "MADDE 11- (1) Tüketici hakem heyetine yapılan başvurular şahsen veya avukat aracılığıyla; elden, posta yoluyla veya elektronik ortamda e-Devlet kapısı üzerinden Tüketici Bilgi Sistemi ile yapılır.\n(2) Başvuru, üçüncü fıkrada yer alan unsurları içeren dilekçe ve varsa delil oluşturan ilgili belgelerle birlikte tüketici hakem heyetine yapılır.\n(3) Başvuruda, başvuru sahibinin; adı, soyadı veya unvanı, Türkiye Cumhuriyeti vatandaşları için T.C. kimlik numarası, diğer ülke vatandaşları için pasaport numarası ya da yabancı kimlik numarası, başvuru sahibinin tüketici olmaması durumunda ise vergi kimlik numarası, adresi ve varsa diğer iletişim bilgileri ile varsa vekilinin adı, soyadı, vergi kimlik numarası ile adresi, uyuşmazlık konusu, talebi ve Türk Lirası cinsinden uyuşmazlık değeri ile şikayet edilene ilişkin bilgilere yer verilmesi zorunludur. Uyuşmazlık değerinin döviz cinsinden olması durumunda, söz konusu değer başvuru tarihindeki Türkiye Cumhuriyet Merkez Bankasının belirlediği efektif döviz satış kuru esas alınarak Türk Lirasına çevrilir.\n(4) Elektronik ortamda e-Devlet kapısı üzerinden yapılan başvuruların Tüketici Bilgi Sistemi ile yapılması zorunludur. Bu başvuruların geçerli olabilmesi için uyuşmazlıkla ilgili başvuru formunun eksiksiz olarak doldurulması, varsa bilgi ve belgelerin Tüketici Bilgi Sistemine yüklenmiş olması gerekir.",
+    "ozet": "Hakem heyetine başvuru şahsen veya avukatla; elden, postayla ya da e-Devlet üzerinden Tüketici Bilgi Sistemi ile yapılır. Dilekçede kimlik ve adres bilgileri, uyuşmazlık konusu, talep, TL cinsinden değer ve şikâyet edilen bilgileri bulunmalı, varsa belgeler eklenmelidir.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "e-Devlet",
+      "TÜBİS",
+      "başvuru nasıl yapılır",
+      "dilekçe",
+      "gerekli belgeler",
+      "Tüketici Bilgi Sistemi"
+    ],
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39730&MevzuatTur=7&MevzuatTertip=5",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": ""
+  },
+  {
+    "id": "TEBLIG2026-3",
+    "kaynak": "6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 68 inci ve Tüketici Hakem Heyetleri Yönetmeliğinin 6 ncı Maddelerinde Yer Alan Parasal Sınırların Artırılmasına İlişkin Tebliğ (RG 23/12/2025, Sayı 33116)",
+    "kisa_ad": "TEBLIG2026",
+    "madde_no": "3",
+    "fikra": null,
+    "baslik": "Parasal sınırlar",
+    "metin": "MADDE 3- (1) 2026 yılı için yapılacak başvurularda değeri 186.000 (yüz seksen altı bin) Türk Lirasının altında bulunan uyuşmazlıklarda, İl veya İlçe Tüketici Hakem Heyetleri görevlidir.",
+    "ozet": "2026 yılında değeri 186.000 TL'nin altındaki uyuşmazlıklarda il veya ilçe tüketici hakem heyetleri görevlidir; bu tutar ve üzeri tüketici mahkemesine gider.",
+    "konular": [
+      "basvuru_yolu"
+    ],
+    "anahtar_kelimeler": [
+      "186.000",
+      "parasal sınır",
+      "2026",
+      "hakem heyeti mi mahkeme mi",
+      "tutar"
+    ],
+    "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251223-5.htm",
+    "erisim_tarihi": "2026-12-21",
+    "dogrulandi": true,
+    "not": "1/1/2026'da yürürlüğe girdi. 2027 tebliği 21/12/2026 itibarıyla yayımlanmamıştı."
+  }
+]
