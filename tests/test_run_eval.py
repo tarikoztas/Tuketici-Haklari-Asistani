@@ -101,3 +101,13 @@ def test_rapor_uretir(tmp_path):
     md = (tmp_path / "ozet.md").read_text(encoding="utf-8")
     assert "v1" in md and "v4" in md and "recall@5" in md
     assert set(veri["surumler"]) == {"v1", "v3"}
+
+
+def test_yeniden_puanla_ayni_sonucu_verir(tmp_path):
+    run_eval.kos("v3", "dev", klasor=tmp_path, senaryolar=SENARYOLAR[:2])
+    veri = json.loads((tmp_path / "v3_dev.json").read_text(encoding="utf-8"))
+    eski = [v["metrikler"] for v in veri["vakalar"]]
+    for v in veri["vakalar"]:
+        v["metrikler"] = {}
+    yeni = run_eval.yeniden_puanla(veri, SENARYOLAR)
+    assert [v["metrikler"] for v in yeni["vakalar"]] == eski

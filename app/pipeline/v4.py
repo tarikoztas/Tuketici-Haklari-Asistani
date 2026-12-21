@@ -11,7 +11,8 @@ from app.pipeline.zincir import Zincir, ZincirAyarlari
 SURUM = "v4"
 ACIKLAMA = "v3 + dev hata analizine dayalı, ölçülerek yapılan iyileştirmeler."
 
-AYARLAR = ZincirAyarlari(surum=SURUM)
+AYARLAR = ZincirAyarlari(surum=SURUM, arac_dayanaklari=True,  # iter 1
+                         oz_duzeltme=True)       # iter 2
 _ZINCIR = Zincir(AYARLAR)
 
 

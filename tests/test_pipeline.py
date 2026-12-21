@@ -23,8 +23,19 @@ def test_her_surum_ortak_arayuz(surum):
     assert any("hukuki danışmanlık değildir" in u for u in s["sonuc"]["uyarilar"])
 
 
-def test_v4_baslangicta_v3_ile_ayni():
-    for ad in ("olay_cikar", "hesapla", "cevap_yaz", "few_shot_cevap"):
+def test_v1_v3_promptlari_donmus():
+    """Kural 3: v1–v3 değerlendirildikten sonra değişmez. Promptların hash'i sonuç dosyalarındakiyle aynı olmalı."""
+    for surum in ("v1", "v2", "v3"):
+        for bolum in ("dev", "test"):
+            yol = config.SONUC_KLASORU / f"{surum}_{bolum}.json"
+            if yol.is_file():
+                kayit = json.loads(yol.read_text(encoding="utf-8"))["prompt_hash"]
+                assert prompts.surum_hash(surum) == kayit, f"{surum} promptları {yol.name} koşusundan sonra değişmiş"
+
+
+def test_v4_yalnizca_olay_ve_hesaplama_promptlarinda_v3_ile_ayni_baslar():
+    """v4 optimizasyonu bu iki adımda değişiklik gerektirmedi; değişirse CHANGELOG'a yazılmalı."""
+    for ad in ("olay_cikar", "hesapla"):
         assert prompts.yukle("v4", ad) == prompts.yukle("v3", ad)
 
 
@@ -199,3 +210,13 @@ def test_dilekce_kapsam_disi_reddedilir():
     analiz = analiz_et("İlan sitesinden bir şahıstan ikinci el koltuk aldım.", surum="v3", bugun=BUGUN)["sonuc"]
     with pytest.raises(dilekce.DilekceHatasi):
         dilekce.dilekce_uret(analiz)
+
+
+def test_v4_arac_dayanaklari_baglama_eklenir():
+    s = analiz_et("Mağazadan aldığım ütü 01.06.2026'da bozuldu, 250.000 TL ödedim.", surum="v4", bugun=BUGUN)
+    ekler = [g for g in s["iz"]["getirilen_maddeler"] if g.get("kaynak") == "arac_dayanagi"]
+    idler = {g["id"] for g in s["iz"]["getirilen_maddeler"]}
+    assert ekler and {"TKHK-73", "TKHK-73A"} <= idler       # mahkeme dayanağı RAG'de gelmese de bağlamda
+    assert len(idler) == len(s["iz"]["getirilen_maddeler"])  # tekrar yok
+    v3 = analiz_et("Mağazadan aldığım ütü 01.06.2026'da bozuldu, 250.000 TL ödedim.", surum="v3", bugun=BUGUN)
+    assert not [g for g in v3["iz"]["getirilen_maddeler"] if g.get("kaynak") == "arac_dayanagi"]

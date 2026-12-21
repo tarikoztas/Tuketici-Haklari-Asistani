@@ -2,7 +2,8 @@
 
 - Atıflar regex ile çıkarılır: "6502 sayılı Kanun'un 11. maddesi", "TKHK m.11/1", "Mesafeli Sözleşmeler
   Yönetmeliği 15. madde", "TKHK-11" → `TKHK-11`, `TKHK-11-1`, `MSY-15`. Bir madde numarası en yakın önceki
-  mevzuat adına bağlanır. Mevzuatı belirlenemeyen numara `BILINMEYEN-n` olur ve uydurma sayılır.
+  mevzuat adına bağlanır. Mevzuatı belirlenemeyen numara `BILINMEYEN-n`, bilgi tabanı dışındaki kanunlar
+  `TBK-n`, `TTK-n` gibi kaydedilir; bunlar bilgi tabanında olmadığı için uydurma sayılır.
 - Konu ve kapsam önce sondaki `Konu:` satırından, yoksa anahtar kelimelerden okunur.
 - Merci ve süreler anahtar kelime / kalıp ile bulunur.
 """
@@ -23,6 +24,11 @@ MEVZUAT_KALIPLARI: list[tuple[str, str]] = [
     ("GBY", r"garanti\s+belgesi\s+yönetmeliği|\bgby\b"),
     ("SSHY", r"satış\s+sonrası\s+hizmetler(e\s+ilişkin)?\s+yönetmeli[ğk]|\bsshy\b"),
     ("THHY", r"tüketici\s+hakem\s+heyetleri\s+yönetmeliği|\bthhy\b"),
+    # bilgi tabanında olmayan diğer kanunlar: atıfları kendi adlarıyla kaydedilir (uydurma/kapsam dışı sayılır)
+    ("TBK", r"borçlar\s+kanunu|\btbk\b|6098"),
+    ("TTK", r"ticaret\s+kanunu|\bttk\b|6102"),
+    ("TMK", r"medeni\s+kanun|\btmk\b|4721"),
+    ("HMK", r"hukuk\s+muhakemeleri\s+kanunu|\bhmk\b|6100"),
     ("TKHK", r"6502|tüketicinin\s+korunması\s+hakkında\s+kanun|\btkhk\b|tüketici\s+kanunu|\bkanun(un|'un|’un|da|'da|’da|a|'a)?\b"),
     ("BILINMEYEN", r"\byönetmeli(k|ğin|ğinin|ği)\b"),
 ]

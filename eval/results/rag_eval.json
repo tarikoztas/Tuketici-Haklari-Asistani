@@ -1,0 +1,1079 @@
+{
+ "tarih": "2026-12-21T21:40:43",
+ "embed_model": "gemini-embedding-2",
+ "k": 5,
+ "esik": 0.3,
+ "konu_bonusu": 0.1,
+ "bolumler": {
+  "dev": {
+   "vaka": 27,
+   "ozet": {
+    "bonus_kapali": {
+     "recall@5": 0.963,
+     "grup_kapsama@5": 0.8889,
+     "ortalama_sira": 3.11
+    },
+    "bonus_acik": {
+     "recall@5": 0.963,
+     "grup_kapsama@5": 0.9259,
+     "ortalama_sira": 2.93
+    }
+   },
+   "vakalar": [
+    {
+     "id": "S01",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "SSHY-14-3",
+       "TKHK-10",
+       "TKHK-11-4",
+       "TKHK-12"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-10",
+       "TKHK-11-4",
+       "TKHK-12",
+       "TKHK-8"
+      ]
+     }
+    },
+    {
+     "id": "S02",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-15-1",
+       "TKHK-11-4",
+       "TKHK-8",
+       "MSY-16"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-8",
+       "TKHK-10",
+       "TKHK-12"
+      ]
+     }
+    },
+    {
+     "id": "S04",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-16",
+       "MSY-13",
+       "MSY-9",
+       "MSY-12-1",
+       "TKHK-11-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-16",
+       "MSY-13",
+       "MSY-9",
+       "MSY-12-1",
+       "TKHK-11-1"
+      ]
+     }
+    },
+    {
+     "id": "S05",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "MSY-17",
+       "TKHK-11-1",
+       "SSHY-14-3",
+       "TKHK-15-1",
+       "TKHK-8"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "MSY-17",
+       "TKHK-11-1",
+       "MSY-13",
+       "MSY-16",
+       "TKHK-48-4"
+      ]
+     }
+    },
+    {
+     "id": "S07",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "SSHY-10-4",
+       "SSHY-14-3",
+       "TKHK-56",
+       "TKHK-11-4",
+       "GBY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "SSHY-10-4",
+       "SSHY-14-3",
+       "TKHK-56",
+       "TKHK-11-4",
+       "GBY-6"
+      ]
+     }
+    },
+    {
+     "id": "S09",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "SSHY-14-3",
+       "SSHY-10-4",
+       "TKHK-56",
+       "GBY-9",
+       "GBY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "SSHY-14-3",
+       "SSHY-10-4",
+       "TKHK-56",
+       "GBY-9",
+       "GBY-6"
+      ]
+     }
+    },
+    {
+     "id": "S10",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "TKHK-11-1",
+       "TKHK-15-3",
+       "TKHK-11-4",
+       "TEBLIG2026-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "TKHK-15-3",
+       "TKHK-16",
+       "TKHK-13",
+       "TKHK-11-1"
+      ]
+     }
+    },
+    {
+     "id": "S12",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "MSY-16",
+       "TKHK-48-1",
+       "TKHK-15-3",
+       "TKHK-13"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "TKHK-15-3",
+       "TKHK-13",
+       "TKHK-16",
+       "MSY-16"
+      ]
+     }
+    },
+    {
+     "id": "S13",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-68",
+       "THHY-11",
+       "TEBLIG2026-3",
+       "TKHK-70",
+       "THHY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-68",
+       "THHY-11",
+       "TEBLIG2026-3",
+       "TKHK-70",
+       "THHY-6"
+      ]
+     }
+    },
+    {
+     "id": "S14",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TEBLIG2026-3",
+       "THHY-11",
+       "TKHK-68",
+       "TKHK-70",
+       "THHY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TEBLIG2026-3",
+       "THHY-11",
+       "TKHK-68",
+       "TKHK-70",
+       "THHY-6"
+      ]
+     }
+    },
+    {
+     "id": "S15",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-70",
+       "THHY-11",
+       "TKHK-68",
+       "TEBLIG2026-3",
+       "THHY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-70",
+       "THHY-11",
+       "TKHK-68",
+       "TEBLIG2026-3",
+       "THHY-6"
+      ]
+     }
+    },
+    {
+     "id": "S17",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-11-1",
+       "TKHK-15-1",
+       "TKHK-11-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-11-1",
+       "TKHK-15-1",
+       "TKHK-11-4"
+      ]
+     }
+    },
+    {
+     "id": "S18",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-15-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-15-1"
+      ]
+     }
+    },
+    {
+     "id": "S19",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "TKHK-52-1",
+       "TKHK-48-4",
+       "ASY-24"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "TKHK-52-1",
+       "ASY-24",
+       "TKHK-48-4"
+      ]
+     }
+    },
+    {
+     "id": "S20",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-52-4",
+       "TKHK-52-1",
+       "ASY-22",
+       "ASY-24",
+       "MSY-16"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-52-4",
+       "TKHK-52-1",
+       "ASY-22",
+       "ASY-24",
+       "MSY-16"
+      ]
+     }
+    },
+    {
+     "id": "S22",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-15-1",
+       "TKHK-10",
+       "GBY-9"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-5-1",
+       "TKHK-11-1",
+       "TKHK-5-4",
+       "TKHK-11-4",
+       "TKHK-15-1"
+      ]
+     }
+    },
+    {
+     "id": "S23",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-16",
+       "TKHK-48-1",
+       "TKHK-8",
+       "TKHK-48-4",
+       "TKHK-52-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-5-1",
+       "TKHK-5-4",
+       "MSY-16",
+       "TKHK-48-1",
+       "TKHK-8"
+      ]
+     }
+    },
+    {
+     "id": "S26",
+     "kategori": "eksik_bilgi",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-16",
+       "MSY-13",
+       "TKHK-48-4",
+       "MSY-15",
+       "TKHK-48-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-16",
+       "MSY-13",
+       "TKHK-48-4",
+       "MSY-15",
+       "TKHK-48-1"
+      ]
+     }
+    },
+    {
+     "id": "S28",
+     "kategori": "eksik_bilgi",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 4,
+      "ilk5": [
+       "THHY-11",
+       "TKHK-70",
+       "TKHK-73",
+       "TEBLIG2026-3",
+       "THHY-6"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 4,
+      "ilk5": [
+       "THHY-11",
+       "TKHK-70",
+       "TKHK-73",
+       "TEBLIG2026-3",
+       "THHY-6"
+      ]
+     }
+    },
+    {
+     "id": "S29",
+     "kategori": "eksik_bilgi",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "ASY-24",
+       "TKHK-15-1",
+       "TKHK-48-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "ASY-24",
+       "TKHK-52-1",
+       "TKHK-15-1"
+      ]
+     }
+    },
+    {
+     "id": "S31",
+     "kategori": "kapsam_disi",
+     "bonus_kapali": {
+      "isabet": 0,
+      "grup_kapsama": 0.0,
+      "ilk_sira": 40,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-15-1",
+       "TKHK-15-3",
+       "TKHK-8",
+       "MSY-17"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 0,
+      "grup_kapsama": 0.0,
+      "ilk_sira": 40,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-15-1",
+       "TKHK-15-3",
+       "TKHK-8",
+       "MSY-17"
+      ]
+     }
+    },
+    {
+     "id": "S36",
+     "kategori": "zorlayici",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "TKHK-73",
+       "TKHK-56",
+       "TKHK-11-1",
+       "TKHK-10",
+       "SSHY-14-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-10",
+       "TKHK-11-4",
+       "TKHK-12",
+       "TKHK-8"
+      ]
+     }
+    },
+    {
+     "id": "S37",
+     "kategori": "zorlayici",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "GBY-9",
+       "MSY-16",
+       "TKHK-68",
+       "TEBLIG2026-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-8",
+       "TKHK-10",
+       "TKHK-12"
+      ]
+     }
+    },
+    {
+     "id": "S39",
+     "kategori": "sinir",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-13",
+       "MSY-16",
+       "MSY-9",
+       "MSY-15",
+       "TKHK-48-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "MSY-13",
+       "MSY-16",
+       "MSY-9",
+       "MSY-15",
+       "TKHK-48-4"
+      ]
+     }
+    },
+    {
+     "id": "S40",
+     "kategori": "sinir",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "MSY-13",
+       "MSY-9",
+       "MSY-15",
+       "MSY-11",
+       "MSY-16"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "MSY-13",
+       "MSY-9",
+       "MSY-15",
+       "MSY-11",
+       "MSY-16"
+      ]
+     }
+    },
+    {
+     "id": "S41",
+     "kategori": "sinir",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-56",
+       "GBY-6",
+       "SSHY-10-4",
+       "SSHY-14-3",
+       "TKHK-12"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-56",
+       "GBY-6",
+       "SSHY-10-4",
+       "SSHY-14-3",
+       "TKHK-10"
+      ]
+     }
+    },
+    {
+     "id": "S43",
+     "kategori": "sinir",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 3,
+      "ilk5": [
+       "TKHK-8",
+       "TKHK-15-1",
+       "TKHK-11-1",
+       "TEBLIG2026-3",
+       "MSY-16"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-8",
+       "TKHK-11-1",
+       "TKHK-11-4",
+       "TKHK-10",
+       "TKHK-12"
+      ]
+     }
+    }
+   ]
+  },
+  "test": {
+   "vaka": 10,
+   "ozet": {
+    "bonus_kapali": {
+     "recall@5": 0.9,
+     "grup_kapsama@5": 0.8,
+     "ortalama_sira": 3.9
+    },
+    "bonus_acik": {
+     "recall@5": 0.9,
+     "grup_kapsama@5": 0.9,
+     "ortalama_sira": 3.8
+    }
+   },
+   "vakalar": [
+    {
+     "id": "S03",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 3,
+      "ilk5": [
+       "TKHK-8",
+       "MSY-16",
+       "TKHK-11-1",
+       "TKHK-56",
+       "TKHK-15-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-8",
+       "TKHK-11-1",
+       "TKHK-12",
+       "TKHK-10",
+       "TKHK-11-4"
+      ]
+     }
+    },
+    {
+     "id": "S06",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "MSY-16",
+       "TKHK-48-1",
+       "TKHK-8",
+       "ASY-24",
+       "MSY-12-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "MSY-16",
+       "TKHK-48-1",
+       "MSY-12-1",
+       "TKHK-48-4",
+       "MSY-9"
+      ]
+     }
+    },
+    {
+     "id": "S08",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "SSHY-10-4",
+       "GBY-9",
+       "SSHY-14-3",
+       "TKHK-11-1",
+       "TKHK-15-1"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "SSHY-10-4",
+       "GBY-9",
+       "SSHY-14-3",
+       "TKHK-11-1",
+       "TKHK-11-4"
+      ]
+     }
+    },
+    {
+     "id": "S11",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "TKHK-13",
+       "SSHY-10-4",
+       "TKHK-15-3",
+       "SSHY-14-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-15-1",
+       "TKHK-13",
+       "TKHK-15-3",
+       "TKHK-16",
+       "SSHY-10-4"
+      ]
+     }
+    },
+    {
+     "id": "S16",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-68",
+       "TEBLIG2026-3",
+       "TKHK-10"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-54",
+       "FEY-10",
+       "TKHK-68",
+       "TEBLIG2026-3",
+       "TKHK-10"
+      ]
+     }
+    },
+    {
+     "id": "S21",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "TKHK-15-1",
+       "TKHK-52-1",
+       "MSY-16"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-52-4",
+       "ASY-22",
+       "TKHK-52-1",
+       "ASY-24",
+       "TKHK-15-1"
+      ]
+     }
+    },
+    {
+     "id": "S24",
+     "kategori": "normal",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 0.5,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "GBY-9",
+       "TKHK-15-1",
+       "TKHK-8",
+       "TKHK-11-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-5-1",
+       "TKHK-5-4",
+       "TKHK-11-1",
+       "GBY-9",
+       "TKHK-15-1"
+      ]
+     }
+    },
+    {
+     "id": "S30",
+     "kategori": "kapsam_disi",
+     "bonus_kapali": {
+      "isabet": 0,
+      "grup_kapsama": 0.0,
+      "ilk_sira": 26,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-12",
+       "TKHK-15-1",
+       "GBY-9",
+       "SSHY-14-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 0,
+      "grup_kapsama": 0.0,
+      "ilk_sira": 26,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-12",
+       "TKHK-15-1",
+       "GBY-9",
+       "SSHY-14-3"
+      ]
+     }
+    },
+    {
+     "id": "S35",
+     "kategori": "zorlayici",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-15-3",
+       "GBY-9",
+       "TKHK-15-1",
+       "SSHY-14-3"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 1,
+      "ilk5": [
+       "TKHK-11-1",
+       "MSY-13",
+       "MSY-15",
+       "TKHK-48-4",
+       "MSY-16"
+      ]
+     }
+    },
+    {
+     "id": "S42",
+     "kategori": "sinir",
+     "bonus_kapali": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-12",
+       "TKHK-10",
+       "TKHK-8",
+       "TKHK-11-4"
+      ]
+     },
+     "bonus_acik": {
+      "isabet": 1,
+      "grup_kapsama": 1.0,
+      "ilk_sira": 2,
+      "ilk5": [
+       "TKHK-11-1",
+       "TKHK-12",
+       "TKHK-10",
+       "TKHK-8",
+       "TKHK-11-4"
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

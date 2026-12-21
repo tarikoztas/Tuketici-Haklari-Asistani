@@ -57,3 +57,9 @@ def test_sorular_ve_red():
     assert t.netlestirme_sayisi == 2
     assert ayristir("Tehdit içeren bir mesaj yazamam.\nKonu: ayipli_mal").reddedildi is True
     assert ayristir("Hakem heyetine başvurun.\nKonu: ayipli_mal").reddedildi is False
+
+
+def test_baska_kanun_tkhkya_baglanmaz():
+    a = atiflari_cikar("6502 sayılı Kanun kapsamında değilsiniz. Türk Borçlar Kanunu'nun 219. maddesi ve "
+                       "223. maddesi uygulanır.")
+    assert a == ["TBK-219", "TBK-223"]

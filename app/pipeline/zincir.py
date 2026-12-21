@@ -33,6 +33,7 @@ class ZincirAyarlari:
     oz_duzeltme: bool = False         # v4: doğrulama hatası varsa cevabı bir kez düzelt
     arac_turu: int = 3                # hesaplama adımında en fazla kaç LLM turu
     cevap_few_shot: bool = True       # cevap_yaz + few_shot_cevap
+    arac_dayanaklari: bool = False    # v4: araç sonuçlarının dayandığı maddeleri de bağlama ekle
 
 
 def _olay_varsayilan(metin: str) -> dict:
@@ -94,6 +95,8 @@ class Zincir:
 
         # 4. Hesaplama (tool calling)
         arac_sonuclari = self._hesapla(olay, bugun, iz)
+        if self.ayar.arac_dayanaklari:
+            getirilen = getirilen + self._arac_dayanaklari(arac_sonuclari, {g.id for g in getirilen}, iz)
 
         # 5. Cevap yazımı
         baglam = (f"Bugün: {bugun.isoformat()}\n<olay>{json_metin(olay)}</olay>\n{mevzuat_blogu(getirilen)}\n"
@@ -148,6 +151,20 @@ class Zincir:
                 if yeni == 0:
                     break
         return sonuclar
+
+    @staticmethod
+    def _arac_dayanaklari(arac_sonuclari: list[dict], mevcut: set[str], iz: Iz) -> list[rag.Sonuc]:
+        """Araç sonuçlarının `kaynak_idler` maddelerini (RAG'de gelmediyse) bağlama ekler."""
+        kayitlar = rag.kayit_sozlugu()
+        ek: list[rag.Sonuc] = []
+        for a in arac_sonuclari:
+            for i in a.get("kaynak_idler") or []:
+                if i in kayitlar and i not in mevcut:
+                    mevcut.add(i)
+                    ek.append(rag.Sonuc(i, 0.0, 0.0, 0.0, kayitlar[i]))
+        for s in ek:
+            iz.getirilen_maddeler.append(s.ozet() | {"kaynak": "arac_dayanagi"})
+        return ek
 
     def _cevap_yaz(self, sistem: str, icerik: str, iz: Iz, adim_adi: str, llm_adim: str) -> tuple[dict, bool]:
         with iz.adim(adim_adi) as k:

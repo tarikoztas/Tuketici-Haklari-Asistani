@@ -81,6 +81,20 @@ def vaka_degerlendir(surum: str, senaryo: dict, kb_idler: set[str]) -> dict:
     }
 
 
+def yeniden_puanla(veri: dict, senaryolar: list[dict]) -> dict:
+    """Kayıtlı çıktılardan metrikleri yeniden hesaplar (API çağrısı yok). Ayrıştırıcı/metrik düzeltmeleri için."""
+    kb_idler = set(rag.kayit_sozlugu())
+    sen = {s["id"]: s for s in senaryolar}
+    for v in veri.get("vakalar", []):
+        if v.get("durum") != "tamam" or v["id"] not in sen:
+            continue
+        t = metrics.tahmin_olustur(v["cikti"]["sonuc"])
+        v["tahmin"], v["atiflar"] = t.sozluk(), t.atiflar
+        v["metrikler"] = metrics.hesapla(t, sen[v["id"]]["beklenen"], kb_idler)
+    veri["ozet"] = metrics.ozetle(veri.get("vakalar", []), sen)
+    return veri
+
+
 def vaka_secimi(senaryolar: list[dict], bolum: str, sadece_hatalilar: str | None, ek_rastgele: int,
                 ids: list[str] | None, tohum: int = 42) -> list[dict]:
     secim = [s for s in senaryolar if s["bolum"] == bolum]
@@ -164,7 +178,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--held-out-onay", action="store_true",
                    help="test bölümü koşusu için zorunlu onay (held-out en sonda bir kez koşulur)")
     p.add_argument("--rapor", action="store_true", help="ozet.md / ozet.csv / ozet.json / grafik üret")
+    p.add_argument("--yeniden-puanla", action="store_true",
+                   help="eval/results altındaki tüm koşuların metriklerini kayıtlı çıktılardan yeniden hesapla")
     a = p.parse_args(argv)
+    if a.yeniden_puanla:
+        senaryolar = senaryolari_oku()
+        for yol in sorted(config.SONUC_KLASORU.glob("v*_*.json")):
+            with open(yol, encoding="utf-8") as f:
+                veri = json.load(f)
+            kaydet(yol, yeniden_puanla(veri, senaryolar))
+            print(f"{yol.name}: skor={veri['ozet']['metrikler']['skor']}")
+        if not a.rapor:
+            return 0
     if a.rapor:
         from eval import rapor
 
