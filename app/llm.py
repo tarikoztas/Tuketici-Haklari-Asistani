@@ -111,6 +111,10 @@ class LLMIstemcisi:
         self.mock = config.MOCK_LLM if mock is None else mock
         self.sayac = Sayac()
         self.mock_yanitlayici: MockYanitlayici = _varsayilan_mock
+        if self.mock:
+            from app import mock as _mock  # döngüsel içe aktarmayı önlemek için geç yükleme
+
+            self.mock_yanitlayici = _mock.yanitla
         self._kilit = threading.Lock()
         self._son_istek = 0.0
         self._istemci = None
