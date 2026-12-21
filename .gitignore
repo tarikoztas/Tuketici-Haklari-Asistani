@@ -40,3 +40,6 @@ docs/MODEL_SECIMI.md
 docs/TARIK_YAPACAKLAR.md
 docs/SOZLU_HAZIRLIK.md
 docs/TESLIM_EPOSTASI.md
+
+# yarıda kalan atomik yazım dosyaları
+eval/results/*.json.tmp

@@ -81,9 +81,17 @@ class Indeks:
 
     def ara(self, sorgu: str, konu: str | None = None, k: int | None = None,
             esik: float | None = None) -> list[Sonuc]:
+        return self.sirala(self.sorgu_vektoru(sorgu), konu=konu, k=k, esik=esik)
+
+    @staticmethod
+    def sorgu_vektoru(sorgu: str) -> np.ndarray:
+        return _normalize(np.asarray(istemci().embed([sorgu], gorev="RETRIEVAL_QUERY")[0], dtype=np.float32))
+
+    def sirala(self, sorgu_v: np.ndarray, konu: str | None = None, k: int | None = None,
+               esik: float | None = None) -> list[Sonuc]:
+        """Önceden hesaplanmış sorgu vektörüyle sıralama (değerlendirmede aynı sorgu tekrar embed edilmez)."""
         k = config.RAG_K if k is None else k
         esik = config.RAG_ESIK if esik is None else esik
-        sorgu_v = _normalize(np.asarray(istemci().embed([sorgu], gorev="RETRIEVAL_QUERY")[0], dtype=np.float32))
         benzerlikler = self.vektorler @ sorgu_v
         sonuclar = []
         for kayit, b in zip(self.kayitlar, benzerlikler):
