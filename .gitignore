@@ -1,0 +1,25 @@
+# Gizli bilgiler
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Claude Code kişisel ayarları
+.claude/settings.local.json
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Geçici değerlendirme dosyaları (sonuçlar commit edilir, kilit/geçici dosyalar edilmez)
+eval/results/*.tmp
+eval/results/*.lock
