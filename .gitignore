@@ -23,3 +23,20 @@ Thumbs.db
 # Geçici değerlendirme dosyaları (sonuçlar commit edilir, kilit/geçici dosyalar edilmez)
 eval/results/*.tmp
 eval/results/*.lock
+
+# Yerel çalışma dosyaları: GitHub'a yalnızca yönergenin istediği teslim içeriği gider
+# (kaynak kod, promptlar, test sonuçları, rapor, README). Aşağıdakiler yalnızca yerelde kalır.
+CLAUDE.md
+GOAL.md
+GOAL_KOMUTU.txt
+BASLARKEN_OKU.md
+.claude/
+scripts/
+docs/YONERGE.md
+docs/PROJE_PLANI.md
+docs/BILGI_TABANI_TALIMATI.md
+docs/TEST_SETI_TALIMATI.md
+docs/MODEL_SECIMI.md
+docs/TARIK_YAPACAKLAR.md
+docs/SOZLU_HAZIRLIK.md
+docs/TESLIM_EPOSTASI.md
