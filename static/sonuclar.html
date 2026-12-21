@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Değerlendirme sonuçları · Tüketici Hakları Asistanı</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="uyari-bandi" role="note">⚖️ Bu uygulama hukuki danışmanlık değildir.</div>
+  <header class="ust">
+    <div class="kap">
+      <h1>Tüketici Hakları Asistanı</h1>
+      <nav aria-label="Sayfalar"><a href="/">Analiz</a><a href="/sonuclar.html" aria-current="page">Değerlendirme sonuçları</a></nav>
+    </div>
+  </header>
+  <main class="kap">
+    <section class="kart">
+      <h2>Prompt sürümlerinin karşılaştırması</h2>
+      <p class="ipucu">43 senaryoluk test seti: geliştirme (dev) bölümü prompt iyileştirmede kullanıldı, held-out (test) bölümü yalnızca en sonda bir kez koşuldu. Değerler vaka ortalamasıdır (%). <span id="uretim"></span></p>
+      <div id="hata" class="hata" role="alert" hidden></div>
+      <div id="tablolar"></div>
+    </section>
+    <section class="kart">
+      <h2>Grafik</h2>
+      <img class="grafik" src="/sonuclar/karsilastirma.png" alt="v1–v4 sürümlerinin dev ve held-out bölümlerindeki ana metrikleri gösteren gruplanmış çubuk grafik. Sayısal değerler yukarıdaki tablolarda.">
+    </section>
+    <section class="kart">
+      <h2>RAG getirme kalitesi</h2>
+      <div id="rag"></div>
+    </section>
+    <section class="kart">
+      <h2>v4 optimizasyon iterasyonları</h2>
+      <div id="iterasyonlar"></div>
+    </section>
+  </main>
+  <footer class="kap alt">Bu uygulama hukuki danışmanlık değildir.</footer>
+  <script src="/sonuclar.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tüketici Hakları Asistanı</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="uyari-bandi" role="note">⚖️ Bu uygulama hukuki danışmanlık değildir. Bilgiler 6502 sayılı Kanun ve ilgili yönetmeliklerin resmi metinlerine dayanır; kesin karar için bir avukata veya tüketici hakem heyetine danışın.</div>
+  <header class="ust">
+    <div class="kap">
+      <h1>Tüketici Hakları Asistanı</h1>
+      <nav aria-label="Sayfalar"><a href="/" aria-current="page">Analiz</a><a href="/sonuclar.html">Değerlendirme sonuçları</a></nav>
+    </div>
+  </header>
+
+  <main class="kap">
+    <section class="kart giris" aria-labelledby="giris-baslik">
+      <h2 id="giris-baslik">Sorununuzu anlatın</h2>
+      <p class="ipucu">Ne aldınız, nereden aldınız, ne zaman teslim aldınız, ne kadar ödediniz ve ne istiyorsunuz? Kişisel bilgi (ad, T.C. no, adres) yazmanıza gerek yok.</p>
+      <label for="metin" class="gizli">Sorununuz</label>
+      <textarea id="metin" rows="5" maxlength="2000" placeholder="Örnek: İnternetten aldığım kulaklık 5 gün önce geldi, beğenmedim. İade edebilir miyim?"></textarea>
+      <div class="sayac" aria-live="polite"><span id="karakter">0</span>/2000</div>
+
+      <div class="ornekler" role="group" aria-label="Örnek senaryolar">
+        <span class="etiket">Örnekler:</span>
+        <div id="ornek-dugmeleri"></div>
+      </div>
+
+      <div class="kontroller">
+        <label>Prompt sürümü
+          <select id="surum"></select>
+        </label>
+        <label class="onay"><input type="checkbox" id="karsilastir"> Karşılaştırma modu</label>
+        <label id="surum2-kap" hidden>İkinci sürüm
+          <select id="surum2"></select>
+        </label>
+        <label>Referans tarih
+          <input type="date" id="bugun">
+        </label>
+        <button id="analiz-et" class="birincil">Analiz et</button>
+      </div>
+      <div id="hata" class="hata" role="alert" hidden></div>
+    </section>
+
+    <div id="yukleniyor" class="yukleniyor" hidden aria-live="polite"><span class="donen" aria-hidden="true"></span> Analiz ediliyor… (zincir birkaç adım sürebilir)</div>
+
+    <div id="sonuclar" class="sonuc-izgara"></div>
+
+    <section id="dilekce-bolumu" class="kart" hidden aria-labelledby="dilekce-baslik">
+      <h2 id="dilekce-baslik">Hakem heyeti başvuru dilekçesi taslağı</h2>
+      <p class="ipucu">İsteğe bağlı bilgileri doldurun. Bu bilgiler yapay zekâya <strong>gönderilmez</strong>; taslağa sunucuda kodla yerleştirilir. Boş bıraktıklarınız köşeli parantezle işaretlenir.</p>
+      <form id="dilekce-formu" class="form-izgara">
+        <label>Ad Soyad <input name="ad_soyad" autocomplete="name"></label>
+        <label>T.C. Kimlik No <input name="tc_kimlik_no" inputmode="numeric" maxlength="11"></label>
+        <label>Telefon <input name="telefon" autocomplete="tel"></label>
+        <label>Adres <input name="adres" autocomplete="street-address"></label>
+        <label>İl/İlçe <input name="il_ilce"></label>
+        <label>Satıcı adı/unvanı <input name="satici_adi"></label>
+        <label>Satıcı adresi <input name="satici_adresi"></label>
+        <label>Sipariş No <input name="siparis_no"></label>
+        <button type="submit" class="birincil">Taslak oluştur</button>
+      </form>
+      <div id="dilekce-hata" class="hata" role="alert" hidden></div>
+      <div id="dilekce-sonuc" hidden>
+        <p id="dilekce-eksik" class="eksik-not"></p>
+        <pre id="dilekce-metin" class="dilekce" tabindex="0"></pre>
+        <div class="kontroller">
+          <button id="kopyala">Kopyala</button>
+          <button id="indir">.txt indir</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="madde-penceresi" aria-labelledby="madde-baslik">
+    <h3 id="madde-baslik"></h3>
+    <p id="madde-kaynak" class="ipucu"></p>
+    <div id="madde-metin" class="madde-metin"></div>
+    <p><a id="madde-link" target="_blank" rel="noopener">Resmi kaynağı aç ↗</a></p>
+    <form method="dialog"><button class="birincil">Kapat</button></form>
+  </dialog>
+
+  <footer class="kap alt">Prompt Engineering dönem projesi · Model: <span id="model-adi">…</span> · Bu uygulama hukuki danışmanlık değildir.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
