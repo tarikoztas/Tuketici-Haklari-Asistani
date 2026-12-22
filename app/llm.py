@@ -1,6 +1,6 @@
 """Tek LLM istemcisi.
 
-Tüm Gemini istekleri buradan geçer (CLAUDE.md kural 7):
+Tüm Gemini istekleri buradan geçer:
 - hız sınırlama: iki istek arasında en az `ISTEK_ARALIGI_SN` saniye,
 - 429 / 5xx hatalarında bekle ve tekrar dene (sunucunun önerdiği süre ya da üstel bekleme),
 - günlük kota bittiğinde `KotaBittiHatasi`,

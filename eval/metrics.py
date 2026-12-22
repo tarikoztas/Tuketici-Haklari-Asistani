@@ -1,4 +1,4 @@
-"""Değerlendirme metrikleri (docs/TEST_SETI_TALIMATI.md §4).
+"""Değerlendirme metrikleri.
 
 Her sürümün çıktısı önce ortak bir `Tahmin` biçimine çevrilir (v1 için `eval.metin_ayristir`),
 sonra beklenenle karşılaştırılır. Metrik değeri 1/0 (veya 0–1 arası oran); uygulanamıyorsa None.

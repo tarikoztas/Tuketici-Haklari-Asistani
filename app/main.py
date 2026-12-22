@@ -1,4 +1,4 @@
-"""FastAPI uygulaması: API uç noktaları ve statik arayüz (docs/PROJE_PLANI.md §12).
+"""FastAPI uygulaması: API uç noktaları ve statik arayüz.
 
 Çalıştırma: uvicorn app.main:app --reload   (anahtarsız demo için: MOCK_LLM=1)
 """

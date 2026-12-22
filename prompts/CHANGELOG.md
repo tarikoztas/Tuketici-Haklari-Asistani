@@ -91,4 +91,18 @@ v1 ve v2'deki baskın hatalar ise farklıydı: uydurma atıf (v1 13, v2 12 vaka)
 
 - **Sonuç:** S37 ve S23 tam doğru. Bu, son v4 sürümüdür. Tüm dev ve held-out sonuçları `eval/results/ozet.md`'de.
 
-**Dokunulmayanlar:** Olay çıkarımı (`olay_cikar.md`) ve hesaplama (`hesapla.md`) promptları v3 ile aynı kaldı. Dev hatalarının hiçbiri bu adımlardan kaynaklanmadı.
+### Son ölçüm: tüm dev ve held-out (iterasyonlar bittikten sonra, prompt değişikliği yok)
+
+| Koşu | v3 | v4 |
+|---|---|---|
+| Dev skor (31 vaka) | 0,973 | 0,940 |
+| Held-out skor (12 vaka) | 0,838 | **0,972** |
+| Held-out uydurma yok | 0,667 | **1,000** |
+| Held-out madde kapsama | 0,650 | **1,000** |
+| 43 vakanın ağırlıklı ortalaması | 0,935 | 0,949 |
+
+- **Held-out:** v3'ün held-out'taki 4 uydurma hatasının hepsi bilgi tabanında olmayan fıkra numaralarıydı (örneğin `TKHK-15-4`, `TKHK-52-5`, `SSHY-14-4`). İterasyon 1 (araç dayanakları) ve iterasyon 2 (öz-düzeltme) tam bu hata türünü hedefliyordu; v4 held-out'ta hiç uydurma atıf yapmadı. Bu, iyileştirmenin dev'e aşırı uyum olmadığını, hata *türüne* yönelik olduğu için genellendiğini gösteriyor.
+- **Dev'deki düşüş:** v4'ün tam dev skoru, v3'ün aynı dev koşusundan 3,3 puan düşük. Kaybın önemli bir kısmı *konu* metriğinden geliyor (%100 → %89; S09, S26, S36). Bu vakalarda yanlış konu, RAG'daki konu bonusunu da yanlış maddelere verdiği için madde kapsamayı da düşürüyor. Konuyu olay çıkarımı adımı belirler ve bu adımın promptu v3 ile birebir aynıdır. Yani bu fark iterasyonların etkisi değil, sıcaklık 0'daki belirlenimsizliktir. Aynı gürültü held-out'ta da görülüyor: S03 ve S42'nin konusu v3 ve v4'te aynı biçimde yanlış.
+- Held-out sonuçlarına bakıldıktan sonra hiçbir prompt değiştirilmedi.
+
+**Dokunulmayanlar:** Olay çıkarımı (`olay_cikar.md`) ve hesaplama (`hesapla.md`) promptları v3 ile aynı kaldı. v3'ün dev hata analizinde (iterasyonlardan önce) hiçbir hata bu adımlardan kaynaklanmıyordu.

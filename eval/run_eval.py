@@ -1,4 +1,4 @@
-"""Değerlendirme betiği (docs/TEST_SETI_TALIMATI.md §3).
+"""Değerlendirme betiği.
 
 Örnekler:
   python -m eval.run_eval --surum v3 --bolum dev
@@ -198,7 +198,7 @@ def main(argv: list[str] | None = None) -> int:
     if not a.surum:
         p.error("--surum ya da --rapor gerekli")
     if a.bolum == "test" and not a.held_out_onay:
-        print("Held-out (test) bölümü yalnızca en sonda, tüm sürümler için bir kez koşulur (CLAUDE.md kural 5).\n"
+        print("Held-out (test) bölümü yalnızca en sonda, tüm sürümler için bir kez koşulur.\n"
               "Bilerek koşuyorsanız --held-out-onay ekleyin.")
         return 2
     if a.sadece_hatalilar and a.bolum != "dev":

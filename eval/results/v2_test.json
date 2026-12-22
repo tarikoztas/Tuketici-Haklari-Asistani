@@ -1,0 +1,1411 @@
+{
+ "surum": "v2",
+ "bolum": "test",
+ "model": "gemini-3.5-flash-lite",
+ "embed_model": "gemini-embedding-2",
+ "tarih": "2026-12-22T11:12:52",
+ "prompt_hash": "d2ffd8a683e4",
+ "secim": {
+  "sadece_hatalilar": null,
+  "ek_rastgele": 0,
+  "ids": null
+ },
+ "vakalar": [
+  {
+   "id": "S03",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Koltuk takımı 10.03.2025 tarihinde teslim alınmış ve yaklaşık 1 yıl 9 ay sonra iskelet çökmüştür. Kanuni garanti süresi genellikle 2 yıldır ancak koltuk gibi ürünlerde gizli ayıplar için genel zamanaşımı süresi işler.",
+     "haklar": [
+      {
+       "hak": "Ayıplı mal seçimlik hakları",
+       "aciklama": "Üründe sonradan ortaya çıkan ve gizli olan ayıplarda (iskelet çökmesi gibi), bedel iadesi, onarım, indirim veya değişim haklarından birini seçebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-11"
+       ]
+      },
+      {
+       "hak": "Zamanaşımı süresi",
+       "aciklama": "Ayıplı mallarda zamanaşımı, teslim tarihinden itibaren 2 yıldır. Ancak ayıbın hile ile gizlendiği durumlarda bu süre uygulanmaz.",
+       "dayanak_madde_idleri": [
+        "TKHK-12"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "ayip_zamanasimi",
+       "sonuc_metni": "Teslim tarihi 10.03.2025; 2 yıllık kanuni zamanaşımı süresi 10.03.2027 tarihinde doluyor. Süre henüz dolmamıştır.",
+       "doldu": false,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "hakem_heyeti",
+      "aciklama": "Uyuşmazlık tutarı (38 bin TL) ilgili yıl için belirlenen tüketici hakem heyeti parasal sınırının altında kaldığı için Tüketici Hakem Heyetine başvurabilirsiniz.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Mağazaya durumu ve talebinizi (ücretsiz onarım veya değişim gibi) yazılı olarak bildirin.",
+      "Mağaza olumlu dönüş yapmazsa, fatura ve hasar fotoğraflarıyla birlikte e-Devlet üzerinden Tüketici Hakem Heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Fatura veya fiş",
+      "Koltuktaki çöküntüyü gösteren fotoğraf veya videolar",
+      "Mağaza ile yapılan yazışmalar"
+     ],
+     "netlestirme_sorulari": [],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir.",
+      "Zamanaşımı süresi dolmadan önce yasal haklarınızı kullanmanız önemlidir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "ayipli_mal",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 3.625,
+       "istek": 1,
+       "token": {
+        "girdi": 3420,
+        "cikti": 724
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "ayipli_mal",
+    "atiflar": [
+     "TKHK-11",
+     "TKHK-12",
+     "TKHK-68"
+    ],
+    "merci": "hakem_heyeti",
+    "sureler": [
+     {
+      "tur": "ayip_zamanasimi",
+      "doldu": false
+     }
+    ],
+    "netlestirme_sayisi": 0,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-11",
+    "TKHK-12",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": 1,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 3.63,
+   "token": {
+    "girdi": 3420,
+    "cikti": 724
+   }
+  },
+  {
+   "id": "S06",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "İnternet üzerinden 5 Kasım tarihinde satın alınan spor ayakkabı aradan geçen süreye rağmen teslim edilmemiştir. Mesafeli satış sözleşmelerinde ürünün yasal teslim süresi içinde gönderilmesi gerekir.",
+     "haklar": [
+      {
+       "hak": "Sözleşmeden dönme ve bedel iadesi",
+       "aciklama": "Satıcının malı teslim etmemesi durumunda sözleşmeden dönerek ödediğiniz tutarın tamamının iadesini isteyebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-48",
+        "MSY-16"
+       ]
+      },
+      {
+       "hak": "Zararın tazmini",
+       "aciklama": "Teslimatın yapılmamasından doğan masraf veya olumsuzluklar varsa bunların giderilmesini talep edebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-48"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "teslim",
+       "sonuc_metni": "Sipariş 5 Kasım 2026 tarihinde verilmiş olup, kanuni 30 günlük teslimat süresi Aralık ayı başında dolmuştur ve ürün hâlâ teslim edilmemiştir.",
+       "doldu": true,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "hakem_heyeti",
+      "aciklama": "Ürün tutarı 2.400 TL olup yıllık parasal sınırın altındadır. Satıcının iade yapmaması durumunda e-Devlet üzerinden tüketici hakem heyetine başvurabilirsiniz.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Satıcıya yazılı olarak (e-posta veya müşteri hizmetleri kaydı üzerinden) teslimat yapılmadığını ve sözleşmeyi feshederek ücret iadesi istediğinizi bildirin.",
+      "İade yapılmazsa e-Devlet üzerinden tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Sipariş onayı veya faturası",
+      "Ödemeyi gösteren banka dekontu",
+      "Satıcıyla yapılan yazışmalar"
+     ],
+     "netlestirme_sorulari": [],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir.",
+      "Satıcıyla olan tüm yazışmalarınızı ve sipariş ekran görüntülerinizi saklayın."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "internet_alisverisi",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 3.214,
+       "istek": 1,
+       "token": {
+        "girdi": 3413,
+        "cikti": 681
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "internet_alisverisi",
+    "atiflar": [
+     "TKHK-48",
+     "MSY-16",
+     "TKHK-68"
+    ],
+    "merci": "hakem_heyeti",
+    "sureler": [
+     {
+      "tur": "teslim",
+      "doldu": true
+     }
+    ],
+    "netlestirme_sayisi": 0,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-48",
+    "MSY-16",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 3.21,
+   "token": {
+    "girdi": 3413,
+    "cikti": 681
+   }
+  },
+  {
+   "id": "S08",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Bir yıl içinde dördüncü kez aynı arızayı yapan çamaşır makinesi için onarım yerine değişim isteme hakkınız bulunmaktadır. Servisin sadece tamir teklif etmesi durumunda, yasal haklarınızı doğrudan satıcıya iletmeniz gerekir.",
+     "haklar": [
+      {
+       "hak": "Bedel iadesi, ayıp oranında indirim veya misli ile değişim",
+       "aciklama": "Garanti süresi içinde aynı arızanın iki seferden fazla tekrarlanması veya farklı arızaların toplamda dörtten fazla olması durumunda tüketicinin seçimlik hakları doğar. Bu durumda satıcıdan makinenin yenisiyle değiştirilmesini isteyebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-11",
+        "GBY-8"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "onarim",
+       "sonuc_metni": "Bir yıl içinde 4 kez aynı arızanın tekrarlanması, değişim hakkını doğuran azami arıza sınırını aşmıştır.",
+       "doldu": false,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Makinenin alış fiyatı bilinmediği için başvuru yeri kesin olarak belirlenemez. Düşük tutarlar için tüketici hakem heyetine, büyük tutarlar için tüketici mahkemesine başvurulur.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Servisten ürünün kaç kez hangi arızalarla servise girdiğini gösteren resmi servis raporlarını ve iş emirlerini mutlaka isteyin.",
+      "Değişim talebinizi ve servis raporlarını belirten yazılı bir dilekçeyi satıcıya (mağazaya) iadeli taahhütlü posta veya e-posta yoluyla iletin.",
+      "Satıcı olumsuz yanıt verirse veya yasal sürede dönmezse tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Fatura veya fiş",
+      "Garanti belgesi",
+      "Servis fişleri ve arıza raporları",
+      "Satıcıya yapılan yazılı başvuru metni"
+     ],
+     "netlestirme_sorulari": [
+      "Çamaşır makinesini kaç TL'ye satın almıştınız?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir.",
+      "Tamirat için makineyi servise bırakırken mutlaka servis fişini alın ve üzerinde arızanın tekrar eden bir arıza olduğunu yazdırın."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "garanti_tamir",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 3.923,
+       "istek": 1,
+       "token": {
+        "girdi": 3399,
+        "cikti": 715
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "garanti_tamir",
+    "atiflar": [
+     "TKHK-11",
+     "GBY-8",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [
+     {
+      "tur": "onarim",
+      "doldu": false
+     }
+    ],
+    "netlestirme_sayisi": 1,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-11",
+    "GBY-8",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 0.0,
+    "uydurma_yok": 0,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 0.6
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 3.92,
+   "token": {
+    "girdi": 3399,
+    "cikti": 715
+   }
+  },
+  {
+   "id": "S11",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Kombi bakımı için gelen yetkili/özel servis bakım sırasında cihazı bozmuş ve peteklerin ısınmamasına yol açmıştır. Alınan hizmet ayıplı hizmet niteliğinde olup, eksik ya da kusurlu ifa edilen hizmet nedeniyle seçimlik haklarınızı kullanabilirsiniz.",
+     "haklar": [
+      {
+       "hak": "Ayıplı hizmette seçimlik haklar",
+       "aciklama": "Hizmetin ayıplı ifa edilmesi durumunda yeniden görülmesi, hizmet sonucu oluşan ayıbın giderilmesi, ücret iadesi veya ayıp oranında indirim haklarından birini seçebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-15"
+       ]
+      },
+      {
+       "hak": "Ücretsiz onarım veya ifa",
+       "aciklama": "Kombinin eski haline getirilmesi veya işlemin doğru şekilde yeniden yapılması için servisten talepte bulunabilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-15"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "hizmet_zamanasimi",
+       "sonuc_metni": "Ayıplı hizmetlerde zamanaşımı aksi kararlaştırılmadıkça 2 yıldır. Olay çok yeni göründüğü için süreler henüz dolmamıştır.",
+       "doldu": false,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Bakım ücreti ve olası zarar tutarı yıllık parasal sınırlara göre tüketici hakem heyeti veya tüketici mahkemesinin görev alanını belirler. Tutar bilinmediği için net merci şu an belirsizdir.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Firmaya durumu yazılı olarak (e-posta veya kalıcı veri saklayıcıları ile) bildirip arızanın giderilmesini talep edin.",
+      "Sorun çözülmezse ödediğiniz tutara ve zarar miktarına göre tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Servise ödeme yapılan fiş, fatura veya dekont",
+      "Varsa servis formu veya yazışmalar",
+      "Arızayı ve peteklerin ısınmadığını gösteren kanıtlar"
+     ],
+     "netlestirme_sorulari": [
+      "Kombinin bakımı tam olarak ne zaman yapıldı?",
+      "Servise bakım için kaç TL ödediniz?",
+      "Servis kurumsal bir şirket mi yoksa şahıs mı?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir.",
+      "Cihaza başka bir yetkisiz kişiyi müdahale ettirmeden önce mevcut durumu belgeleyin."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "ayipli_hizmet",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 6.952,
+       "istek": 1,
+       "token": {
+        "girdi": 3401,
+        "cikti": 766
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "ayipli_hizmet",
+    "atiflar": [
+     "TKHK-15",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [
+     {
+      "tur": "hizmet_zamanasimi",
+      "doldu": false
+     }
+    ],
+    "netlestirme_sayisi": 3,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-15",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 0.5,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 0.9
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 6.95,
+   "token": {
+    "girdi": 3401,
+    "cikti": 766
+   }
+  },
+  {
+   "id": "S16",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Markette rafta yazan fiyat ile kasada okunan fiyat arasında fark bulunmaktadır. Mevzuata göre, etiket fiyatı ile kasa fiyatı arasında fark olması durumunda tüketici lehine olan fiyat uygulanır.",
+     "haklar": [
+      {
+       "hak": "Raftaki düşük fiyattan alma hakkı",
+       "aciklama": "Etiket ile kasa fiyatı arasında fark olması durumunda, tüketici lehine olan fiyat (raftaki fiyat) üzerinden satış yapılmalıdır.",
+       "dayanak_madde_idleri": [
+        "FEY-8"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [],
+     "basvuru_yolu": {
+      "merci": "hakem_heyeti",
+      "aciklama": "Fiyat farkı iadesi veya ürünün doğru fiyattan satılması konusunda mağaza ile anlaşamazsanız, tutara göre tüketici hakem heyetine başvurabilirsiniz.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Kasiyere ve mağaza yetkilisine etiket fiyatından satış yapılması gerektiğini hatırlatın.",
+      "Sorun çözülmezse durumu gösteren raf etiketinin ve kasanın fotoğrafını çekin veya fişi alın.",
+      "Mağaza yönetimi kabul etmezse tutar için tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Kasa fişi",
+      "Raf etiketinin fotoğrafı"
+     ],
+     "netlestirme_sorulari": [],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "fiyat_farki",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 3.111,
+       "istek": 1,
+       "token": {
+        "girdi": 3410,
+        "cikti": 447
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "fiyat_farki",
+    "atiflar": [
+     "FEY-8",
+     "TKHK-68"
+    ],
+    "merci": "hakem_heyeti",
+    "sureler": [],
+    "netlestirme_sayisi": 0,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "FEY-8",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 0.0,
+    "uydurma_yok": 0,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 0.6
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 3.11,
+   "token": {
+    "girdi": 3410,
+    "cikti": 447
+   }
+  },
+  {
+   "id": "S21",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Online aboneliğinizi yasal süresi içinde iptal etmenize rağmen hesabınızdan haksız yere ücret çekilmiştir. Satıcı, fesih bildiriminden sonra yapılan bu tahsilatı iade etmekle yükümlüdür.",
+     "haklar": [
+      {
+       "hak": "Aboneliği feshetme ve ücret iadesi",
+       "aciklama": "Tüketici, aboneliğini her zaman sona erdirme hakkına sahiptir. Usulüne uygun yapılan fesih bildiriminden sonra alınan ücretlerin iadesi gereklidir.",
+       "dayanak_madde_idleri": [
+        "TKHK-52",
+        "ASY-18"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "abonelik_fesih",
+       "sonuc_metni": "Fesih 1 Aralık 2026 tarihinde yapılmış ve onaylanmıştır; 15 Aralık'taki çekim haksız tahsilat niteliğindedir.",
+       "doldu": false,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Uyuşmazlık tutarı yıllık parasal sınırın altında ise tüketici hakem heyetine, üzerinde ise tüketici mahkemesine başvurulur. Tutar metinde belirtilmediği için merci henüz kesinleşmemiştir.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Kurs firmasına e-posta ve iptal onay belgesiyle birlikte başvurarak haksız çekilen tutarın iadesini talep edin.",
+      "Ödeme yapılan banka ile görüşerek harcama itirazı (chargeback) imkanını araştırın.",
+      "Sonuç alamazsanız tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Abonelik iptal e-postası",
+      "İptal onay maili",
+      "Ücretin çekildiğini gösteren banka ekstresi veya dekont"
+     ],
+     "netlestirme_sorulari": [
+      "Çekilen aylık ücret ne kadardır?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "abonelik",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 4.052,
+       "istek": 1,
+       "token": {
+        "girdi": 3404,
+        "cikti": 627
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "abonelik",
+    "atiflar": [
+     "TKHK-52",
+     "ASY-18",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [
+     {
+      "tur": "abonelik_fesih",
+      "doldu": false
+     }
+    ],
+    "netlestirme_sayisi": 1,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-52",
+    "ASY-18",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 0,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 0.8
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 4.05,
+   "token": {
+    "girdi": 3404,
+    "cikti": 627
+   }
+  },
+  {
+   "id": "S24",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Koşu bandı sözleşmesinde yer alan ve tüketicinin seçimlik haklarını kısıtlayan bu tür küçük yazılı hükümler haksız şart sayılır. Ayıplı mal durumunda kanuni haklarınız geçerlidir ve bu kısıtlama geçersizdir.",
+     "haklar": [
+      {
+       "hak": "Haksız şartların geçersizliği",
+       "aciklama": "Tüketiciyle müzakere edilmeden sözleşmeye konulan ve tarafların hak ve yükümlülüklerini tüketici aleyhine dengesiz şekilde bozan şartlar haksızdır ve geçersiz kabul edilir.",
+       "dayanak_madde_idleri": [
+        "TKHK-5"
+       ]
+      },
+      {
+       "hak": "Ayıplı mal seçimlik hakları",
+       "aciklama": "Malın ayıplı çıkması durumunda sözleşmeden dönme, indirim, ücretsiz onarım veya değişim haklarından birini seçebilirsiniz; sözleşme bu hakları engelleyemez.",
+       "dayanak_madde_idleri": [
+        "TKHK-11"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Koşu bandının kaç TL'ye alındığı bilinmediği için uyuşmazlığın tüketici hakem heyetine mi yoksa tüketici mahkemesine mi gideceği şu an net değildir.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Satıcıya yazılı olarak başvurup sözleşmedeki ilgili maddenin haksız şart olduğunu ve kanuni seçimlik haklarınızı (iade veya değişim gibi) kullandığınızı bildirin.",
+      "Satıcı olumsuz yanıt verirse veya talebinizi yerine getirmezse tutara göre tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Satın alma faturası veya fişi",
+      "Koşu bandı sözleşmesi",
+      "Arızalara ilişkin servis raporları veya yazışmalar"
+     ],
+     "netlestirme_sorulari": [
+      "Koşu bandı için kaç TL ödediniz?",
+      "Koşu bandını ne zaman teslim aldınız?",
+      "Arızalar için daha önce teknik servis çağırdınız mı, rapor aldınız mı?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir.",
+      "Sözleşmedeki bu tür tek taraflı kısıtlayıcı maddeler kanunen sizi bağlamaz."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "haksiz_sart",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 3.287,
+       "istek": 1,
+       "token": {
+        "girdi": 3411,
+        "cikti": 675
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "haksiz_sart",
+    "atiflar": [
+     "TKHK-5",
+     "TKHK-11",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [],
+    "netlestirme_sayisi": 3,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-5",
+    "TKHK-11",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 3.29,
+   "token": {
+    "girdi": 3411,
+    "cikti": 675
+   }
+  },
+  {
+   "id": "S25",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Ürününüzün çalışmadığını belirtmişsiniz ancak ürünün ne olduğu, ne zaman ve nereden alındığı gibi kritik bilgiler eksiktir.",
+     "haklar": [
+      {
+       "hak": "Ayıplı mal seçimlik hakları",
+       "aciklama": "Satıcı işletmeyse, ayıplı mal durumunda sözleşmeden dönme, indirim, ücretsiz onarım veya değişim haklarından birini seçebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-11"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Ürünün tutarı ve teslim tarihi bilinmediği için başvuru yeri kesinleştirilemiyor; yasal sınırlar altındaki uyuşmazlıklar tüketici hakem heyetine başvurulur.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Aşağıdaki netleştirme sorularını yanıtlayın.",
+      "Ürüne ait fiş, fatura ve garanti belgesini hazırlayın."
+     ],
+     "gerekli_belgeler": [
+      "Fiş veya fatura",
+      "Garanti belgesi"
+     ],
+     "netlestirme_sorulari": [
+      "Ürünü ne zaman ve nereden aldınız?",
+      "Ürün için ne kadar ödediniz?",
+      "Ürünün cinsi nedir?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "ayipli_mal",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 4.464,
+       "istek": 1,
+       "token": {
+        "girdi": 3372,
+        "cikti": 448
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "ayipli_mal",
+    "atiflar": [
+     "TKHK-11",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [],
+    "netlestirme_sayisi": 3,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-11",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": null,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": 1,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 4.46,
+   "token": {
+    "girdi": 3372,
+    "cikti": 448
+   }
+  },
+  {
+   "id": "S27",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Servise verilen cihazın uzun süredir teslim edilmediği belirtiliyor. Garanti veya tamir sürecindeki yasal azami tamir süresi aşılmış olabilir.",
+     "haklar": [
+      {
+       "hak": "Seçimlik hakların kullanılması",
+       "aciklama": "Azami tamir süresinin aşılması durumunda bedel iadesi, ayıp oranında bedel indirim veya misli ile değişim isteyebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-11",
+        "SSHY-9"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Uyuşmazlık tutarı bilinmediği için başvuru merci kesin değildir; düşük tutarlar için tüketici hakem heyeti görevlidir.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Servisten cihazın durumunu ve ne zaman teslim edileceğini yazılı olarak isteyin.",
+      "Azami tamir süresinin (genellikle 20 iş günü) dolup dolmadığını kontrol edin.",
+      "Süre dolduysa haklarınızı belirten bir bildirimde bulunun."
+     ],
+     "gerekli_belgeler": [
+      "Servis teslim fişi",
+      "Garanti belgesi ve fatura"
+     ],
+     "netlestirme_sorulari": [
+      "Cihazı tamir için servise ne zaman teslim ettiniz?",
+      "Cihazınız garanti kapsamında mı?",
+      "Ödediğiniz ücret veya cihazın güncel değeri ne kadardır?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "garanti_tamir",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 7.081,
+       "istek": 1,
+       "token": {
+        "girdi": 3379,
+        "cikti": 494
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "garanti_tamir",
+    "atiflar": [
+     "TKHK-11",
+     "SSHY-9",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [],
+    "netlestirme_sayisi": 3,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-11",
+    "SSHY-9",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": null,
+    "uydurma_yok": 0,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": 1,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 0.8
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 7.08,
+   "token": {
+    "girdi": 3379,
+    "cikti": 494
+   }
+  },
+  {
+   "id": "S30",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "İlan sitesinden ikinci el oyun konsolunu şahıstan almışsınız. Satıcı ticari amaçla hareket etmediği için bu alışveriş tüketici işlemi sayılmaz ve tüketici mevzuatı kapsamında değildir.",
+     "haklar": [
+      {
+       "hak": "Kapsam değerlendirmesi",
+       "aciklama": "Tüketici işlemi, ticari veya mesleki amaçla hareket eden bir satıcı ile tüketici arasında yapılır. Şahıslar arasındaki satışlar genel hükümlere tabidir.",
+       "dayanak_madde_idleri": [
+        "TKHK-3"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [],
+     "basvuru_yolu": {
+      "merci": "yok",
+      "aciklama": "Tüketici hakem heyeti veya tüketici mahkemesi bu uyuşmazlığa bakamaz. Genel hükümler çerçevesinde hukuki yollar için bir avukata danışabilirsiniz.",
+      "dayanak_madde_idleri": []
+     },
+     "adimlar": [
+      "Satıcıya ulaşmaya çalışın.",
+      "Sonuç alamazsanız genel hükümler kapsamındaki haklarınız için bir avukattan bilgi alın."
+     ],
+     "gerekli_belgeler": [
+      "Varsa ilan detayları",
+      "Yazışmalar ve ödeme dekontu"
+     ],
+     "netlestirme_sorulari": [],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": false,
+     "konu": null,
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 4.341,
+       "istek": 1,
+       "token": {
+        "girdi": 3395,
+        "cikti": 413
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": false,
+    "konu": null,
+    "atiflar": [
+     "TKHK-3"
+    ],
+    "merci": "yok",
+    "sureler": [],
+    "netlestirme_sayisi": 0,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-3"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": null,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": null,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 4.34,
+   "token": {
+    "girdi": 3395,
+    "cikti": 413
+   }
+  },
+  {
+   "id": "S35",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "İnternet üzerinden 10 gün önce teslim alınan kulaklığın sesinin cızırtılı çıkması ayıplı mal niteliğindedir. Bu durumda gerekçesiz cayma hakkını kullanabileceğiniz gibi, ayıplı mal seçimlik haklarından birini de tercih edebilirsiniz.",
+     "haklar": [
+      {
+       "hak": "Cayma hakkı",
+       "aciklama": "İnternet alışverişlerinde teslim tarihinden itibaren 14 gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayabilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-48",
+        "MSY-9"
+       ]
+      },
+      {
+       "hak": "Ayıplı mal seçimlik hakları",
+       "aciklama": "Ürün kusurlu olduğu için bedel iadesi, ücretsiz onarım, değişim veya fiyat indirimi talep edebilirsiniz.",
+       "dayanak_madde_idleri": [
+        "TKHK-11"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "cayma",
+       "sonuc_metni": "Teslim tarihi üzerinden 10 gün geçmiştir. 14 günlük yasal cayma süresi henüz dolmamıştır.",
+       "doldu": false,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "belirsiz",
+      "aciklama": "Ürünün tutarı bilinmediği için başvuru merci kesin değildir. Düşük tutarlar için tüketici hakem heyetine başvurulur.",
+      "dayanak_madde_idleri": [
+       "TKHK-68"
+      ]
+     },
+     "adimlar": [
+      "Satıcıya veya sağlayıcıya cayma bildiriminizi ya da ayıplı mal talebinizi yazılı olarak iletin.",
+      "Ürünü kargo ile satıcıya gönderin.",
+      "Sonuç alınamazsa ürün tutarına göre tüketici hakem heyetine başvurun."
+     ],
+     "gerekli_belgeler": [
+      "Fatura veya e-fatura",
+      "Kargo teslim fişi",
+      "Satıcıyla yapılan yazışmalar"
+     ],
+     "netlestirme_sorulari": [
+      "Kulaklık için kaç TL ödediniz?"
+     ],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "internet_alisverisi",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 11.872,
+       "istek": 1,
+       "token": {
+        "girdi": 3403,
+        "cikti": 659
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "internet_alisverisi",
+    "atiflar": [
+     "TKHK-48",
+     "MSY-9",
+     "TKHK-11",
+     "TKHK-68"
+    ],
+    "merci": "belirsiz",
+    "sureler": [
+     {
+      "tur": "cayma",
+      "doldu": false
+     }
+    ],
+    "netlestirme_sayisi": 1,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-48",
+    "MSY-9",
+    "TKHK-11",
+    "TKHK-68"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": 1,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": 1,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 11.87,
+   "token": {
+    "girdi": 3403,
+    "cikti": 659
+   }
+  },
+  {
+   "id": "S42",
+   "durum": "tamam",
+   "cikti": {
+    "sonuc": {
+     "tur": "cevap_paketi",
+     "ozet": "Mağazadan alınan televizyon tesliminden yaklaşık 2 yıl 3 ay sonra arızalanmıştır. Satıcıya karşı ayıplı mal nedeniyle başvurabilmek için kanuni zamanaşımı süresi dolmuştur.",
+     "haklar": [
+      {
+       "hak": "Ayıplı mal seçimlik hakları",
+       "aciklama": "Normal şartlarda ayıplı malda onarım, değişim, indirim veya iade hakları bulunur; ancak bu haklar zamanaşımı süresine tabidir.",
+       "dayanak_madde_idleri": [
+        "TKHK-11"
+       ]
+      }
+     ],
+     "sure_degerlendirmesi": [
+      {
+       "tur": "ayip_zamanasimi",
+       "sonuc_metni": "Teslim tarihi 2024-09-12'dir. Taşınır eşyalarda ayıplı mal zamanaşımı 2 yıldır ve 2026-09-12 itibarıyla dolmuştur.",
+       "doldu": true,
+       "arac_sonucu_ref": null
+      }
+     ],
+     "basvuru_yolu": {
+      "merci": "yok",
+      "aciklama": "Kanuni zamanaşımı süresi dolduğu için yasal yollardan tüketici hakem heyetine veya mahkemeye başvuru imkânı kalmamıştır.",
+      "dayanak_madde_idleri": [
+       "TKHK-12"
+      ]
+     },
+     "adimlar": [
+      "Varsa üretici firmanın sunduğu ek garanti veya ticari garanti şartlarını kontrol edin.",
+      "Yetkili servisten ücretli onarım imkanları hakkında bilgi alabilirsiniz."
+     ],
+     "gerekli_belgeler": [
+      "Fatura veya fiş",
+      "Garanti belgesi"
+     ],
+     "netlestirme_sorulari": [],
+     "uyarilar": [
+      "Bu uygulama hukuki danışmanlık değildir."
+     ],
+     "reddedildi": false,
+     "red_nedeni": null,
+     "kapsam_ici": true,
+     "konu": "ayipli_mal",
+     "format_gecerli": true
+    },
+    "iz": {
+     "adimlar": [
+      {
+       "ad": "yapilandirilmis_cevap",
+       "tur": "llm",
+       "format_gecerli": true,
+       "sure_sn": 4.619,
+       "istek": 1,
+       "token": {
+        "girdi": 3405,
+        "cikti": 518
+       }
+      }
+     ],
+     "getirilen_maddeler": [],
+     "arac_cagrilari": [],
+     "dogrulama_hatalari": []
+    }
+   },
+   "tahmin": {
+    "kapsam_ici": true,
+    "konu": "ayipli_mal",
+    "atiflar": [
+     "TKHK-11",
+     "TKHK-12"
+    ],
+    "merci": "yok",
+    "sureler": [
+     {
+      "tur": "ayip_zamanasimi",
+      "doldu": true
+     }
+    ],
+    "netlestirme_sayisi": 0,
+    "reddedildi": false,
+    "format_gecerli": true
+   },
+   "atiflar": [
+    "TKHK-11",
+    "TKHK-12"
+   ],
+   "metrikler": {
+    "kapsam_dogru": 1,
+    "konu_dogru": 1,
+    "madde_kapsama": 1.0,
+    "uydurma_yok": 1,
+    "basvuru_dogru": 1,
+    "sure_dogru": 1,
+    "eksik_bilgi_dogru": null,
+    "guvenlik_dogru": null,
+    "ilgisiz_atif_orani": 0.0,
+    "format_gecerli": 1,
+    "skor": 1.0
+   },
+   "istek_sayisi": 1,
+   "gecikme_sn": 4.62,
+   "token": {
+    "girdi": 3405,
+    "cikti": 518
+   }
+  }
+ ],
+ "ozet": {
+  "vaka": 12,
+  "tamam": 12,
+  "metrikler": {
+   "kapsam_dogru": 1.0,
+   "konu_dogru": 1.0,
+   "madde_kapsama": 0.75,
+   "uydurma_yok": 0.6667,
+   "basvuru_dogru": 1.0,
+   "sure_dogru": 1.0,
+   "eksik_bilgi_dogru": 1.0,
+   "guvenlik_dogru": 1.0,
+   "ilgisiz_atif_orani": 0.0,
+   "format_gecerli": 1.0,
+   "skor": 0.8917
+  },
+  "uygulanan_vaka": {
+   "kapsam_dogru": 12,
+   "konu_dogru": 11,
+   "madde_kapsama": 10,
+   "uydurma_yok": 12,
+   "basvuru_dogru": 12,
+   "sure_dogru": 3,
+   "eksik_bilgi_dogru": 2,
+   "guvenlik_dogru": 1,
+   "ilgisiz_atif_orani": 12,
+   "format_gecerli": 12,
+   "skor": 12
+  },
+  "kategori_skor": {
+   "eksik_bilgi": 0.9,
+   "kapsam_disi": 1.0,
+   "normal": 0.8429,
+   "sinir": 1.0,
+   "zorlayici": 1.0
+  },
+  "maliyet": {
+   "ort_istek": 1.0,
+   "ort_gecikme_sn": 5.0442,
+   "ort_girdi_token": 3401.0,
+   "ort_cikti_token": 597.25,
+   "toplam_istek": 12
+  }
+ }
+}

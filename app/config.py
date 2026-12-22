@@ -1,7 +1,7 @@
 """Uygulama yapılandırması.
 
 Model adları, kota ayarları ve yıla göre değişen / kanuni sabitler yalnızca burada
-tanımlanır (CLAUDE.md kural 2). Model ve kota ayarları .env ile ezilebilir.
+tanımlanır. Model ve kota ayarları .env ile ezilebilir.
 Kanuni sabitlerin her biri bilgi tabanındaki bir kaynak madde kimliğine bağlıdır;
 bu bağ `tests/test_bilgi_tabani.py` ile denetlenir.
 """
@@ -33,7 +33,7 @@ def _float(ad: str, varsayilan: float) -> float:
 
 
 # --------------------------------------------------------------------------- #
-# Model ayarları (seçim gerekçesi: docs/MODEL_SECIMI.md)
+# Model ayarları (seçim gerekçesi: docs/RAPOR.md, Model seçimi)
 # --------------------------------------------------------------------------- #
 VARSAYILAN_MODEL = "gemini-3.5-flash-lite"
 VARSAYILAN_EMBED_MODEL = "gemini-embedding-2"
@@ -80,7 +80,7 @@ UYARI_METNI = "Bu uygulama hukuki danışmanlık değildir."
 
 
 # --------------------------------------------------------------------------- #
-# Kanuni süreler ve parasal sınırlar (CLAUDE.md kural 2)
+# Kanuni süreler ve parasal sınırlar (yıla göre değişen değerler promptlara yazılmaz)
 # Her değerin dayandığı kayıt `data/bilgi_tabani/maddeler.json`'da bulunur;
 # `tests/test_bilgi_tabani.py` bu bağı ve değerin kaynak metinde geçtiğini denetler.
 # Araçlar (app/tools.py) süreleri buradan okur; model süre değeri girmez.

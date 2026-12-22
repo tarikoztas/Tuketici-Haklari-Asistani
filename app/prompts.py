@@ -1,4 +1,4 @@
-"""Prompt dosyalarını okur (CLAUDE.md kural 3: promptlar kodda değil `prompts/<sürüm>/` altında).
+"""Prompt dosyalarını okur (promptlar kodda değil `prompts/<sürüm>/` altında).
 
 Her dosyanın başındaki `<!-- ... -->` yorum bloğu (amaç, teknikler, sürüm notu) insanlar içindir;
 modele gönderilmeden önce çıkarılır.

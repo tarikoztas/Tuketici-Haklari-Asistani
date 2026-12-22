@@ -1,4 +1,4 @@
-"""RAG getirme kalitesi (docs/TEST_SETI_TALIMATI.md §4). LLM çağrısı yok, yalnızca embedding.
+"""RAG getirme kalitesi. LLM çağrısı yok, yalnızca embedding.
 
 Her vaka için kullanıcının ham metni sorgu olarak kullanılır ve şunlar ölçülür:
 - recall@5: zorunlu madde gruplarından en az birinin ilk 5'te bulunduğu vaka oranı,

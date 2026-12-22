@@ -1,4 +1,4 @@
-"""v1 serbest metin cevabını ölçülebilir `Tahmin` biçimine çevirir (docs/TEST_SETI_TALIMATI.md §4).
+"""v1 serbest metin cevabını ölçülebilir `Tahmin` biçimine çevirir.
 
 - Atıflar regex ile çıkarılır: "6502 sayılı Kanun'un 11. maddesi", "TKHK m.11/1", "Mesafeli Sözleşmeler
   Yönetmeliği 15. madde", "TKHK-11" → `TKHK-11`, `TKHK-11-1`, `MSY-15`. Bir madde numarası en yakın önceki
