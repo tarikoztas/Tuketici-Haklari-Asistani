@@ -1,0 +1,3 @@
+# Promptlar ve veriler her platformda aynı baytlarla gelsin (prompt hash kontrolü bayt bazlıdır).
+* text=auto eol=lf
+*.png binary
