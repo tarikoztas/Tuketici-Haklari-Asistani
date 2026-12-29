@@ -10,7 +10,7 @@ Uygulama, İÜ-Cerrahpaşa Bilgisayar Mühendisliği Prompt Engineering dersi d�
 
 > ⚖️ **Bu uygulama hukuki danışmanlık değildir.** Bilgilendirme amaçlıdır; kesin karar için bir avukata veya tüketici hakem heyetine danışın.
 
-📄 **Ayrıntılı proje raporu: [docs/RAPOR.md](docs/RAPOR.md)**
+📄 **Ayrıntılı proje raporu: [docs/RAPOR.md](docs/RAPOR.md)** (PDF sürümü: [docs/RAPOR.pdf](docs/RAPOR.pdf))
 
 ![v4 analizi ve iz paneli](docs/ekran_goruntuleri/01_analiz_v4_iz_paneli.png)
 
