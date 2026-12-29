@@ -136,7 +136,7 @@ Koşular vaka vaka kaydedilir; kota biterse aynı komutla kaldığı yerden deva
 
 ![Sürüm karşılaştırması](eval/results/karsilastirma.png)
 
-Kısaca: Rol, kurallar ve few-shot (v2) davranışı düzeltti ama madde uydurmayı engelleyemedi. RAG ve araçlar (v3) uydurmayı dev'de büyük ölçüde bitirdi. Held-out'ta v3'ün kalan hatası bilgi tabanında olmayan fıkra numaralarıydı; v4'ün dev hata analizine dayalı iyileştirmeleri tam bu hata türünü hedeflediği için held-out'ta en yüksek skoru aldı. Ayrıntılı analiz raporun 7. ve 8. bölümlerindedir.
+Kısaca: Rol, kurallar ve few-shot (v2) davranışı düzeltti ama madde uydurmayı engelleyemedi. RAG ve araçlar (v3) uydurmayı dev'de büyük ölçüde bitirdi. Held-out'ta v3'ün başlıca hatası, bilgi tabanında kimliği tanımlı olmayan fıkra numaraları yazmasıydı (fıkraların metni modele verilmişti; raporun 7. bölümü); v4'ün dev hata analizine dayalı iyileştirmeleri tam bu hata türünü hedeflediği için held-out'ta en yüksek skoru aldı. Ayrıntılı analiz raporun 7. ve 8. bölümlerindedir.
 
 ## Proje yapısı
 

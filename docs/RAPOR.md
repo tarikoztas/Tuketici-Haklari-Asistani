@@ -206,7 +206,7 @@ Atıf eşleştirmesi hiyerarşiktir: `TKHK-11` (madde) `TKHK-11-1` (fıkra) bekl
 
 Ayrıştırıcı birim testlidir ve beş vakada elle kontrol edildi (§7). Kayıtlı çıktılar API'ye tekrar gidilmeden yeniden puanlanabilir; ayrıştırıcıdaki bir düzeltme bu yolla tüm koşulara uygulandı.
 
-**RAG değerlendirmesi.** `eval/rag_eval.py` LLM çağırmadan, yalnızca embedding'le her vakanın zorunlu maddelerinin ilk 5'te gelip gelmediğini ölçer (recall@5). Konu bonusunun etkisi açık ve kapalı olarak karşılaştırılır.
+**RAG değerlendirmesi.** `eval/rag_eval.py` LLM çağırmadan, yalnızca embedding'le iki şeyi ölçer: zorunlu madde gruplarından en az birinin ilk 5'te geldiği vaka oranı (recall@5) ve karşılanan grupların ortalama oranı (grup kapsaması). Konu bonusunun etkisi açık ve kapalı olarak karşılaştırılır.
 
 **Tekrarlanabilirlik.** Sıcaklık 0'dır. Her sonuç dosyası modeli, tarihi ve promptların içerik hash'ini kaydeder. Promptlar değiştiyse betik eski dosyaya ekleme yapmayı reddeder. Her vaka bittiği anda diske yazılır; kota biterse koşu kaldığı yerden devam eder.
 
@@ -260,12 +260,14 @@ Bütün sayılar `eval/results/` altındaki koşu dosyalarından `python -m eval
 
 Gecikmeler, ücretsiz katmanın hız sınırı yüzünden istemcinin istekler arasında beklediği süreyi ve 429 sonrası yeniden denemeleri de içerir; modelin saf yanıt süresi değildir. Kapsam dışı vakalarda v3/v4 tek istekle (yalnızca olay çıkarımı) cevap verir; ortalamayı bu düşürür.
 
-**RAG getirme kalitesi.** Kullanıcının ham metniyle yapılan aramada zorunlu maddelerin ilk 5'te gelme oranı (recall@5) dev'de %96, held-out'ta %90'dır. Konu bonusu recall'u değiştirmedi ama grup kapsamasını dev'de %89'dan %93'e, held-out'ta %80'den %90'a çıkardı ve beklenen maddelerin ortalama sırasını öne çekti (dev 3,11 → 2,93).
+**RAG getirme kalitesi.** Kullanıcının ham metniyle yapılan aramada, zorunlu madde gruplarından en az birinin ilk 5'te geldiği vaka oranı (recall@5) dev'de %96, held-out'ta %90'dır. Konu bonusu recall'u değiştirmedi ama grup kapsamasını dev'de %89'dan %93'e, held-out'ta %80'den %90'a çıkardı ve beklenen maddelerin ortalama sırasını öne çekti (dev 3,11 → 2,93).
 
 **Bulgular:**
 1. **v1 → v2 (rol, kurallar, few-shot, şema):** En büyük sıçrama *davranış* metriklerinde oldu. Süre (%33 → %100), eksik bilgide soru sorma (%0 → %100) ve güvenlik (%33 → %100) neredeyse tamamen düzeldi; kapsam dışı vakalar %38'den %100'e çıktı. Buna karşılık *uydurma yok* yalnızca %58'den %61'e çıktı. İyi yazılmış bir prompt, modele madde numarasını hafızasından yazmayı bıraktıramıyor.
 2. **v2 → v3 (zincir, RAG, araçlar, doğrulama):** Dev'de uydurma yok %61'den %97'ye, madde kapsama %76'dan %87'ye, başvuru yeri %90'dan %100'e çıktı. Bedeli vaka başına yaklaşık 3,8 kat istek ve 2,4 kat girdi tokenıdır.
 3. **Held-out'ta v3'ün düşüşü:** v3 held-out'ta 84 ile v2'nin (89) altında kaldı. Hata dökümü nedenini açıkça gösteriyor: 6 hatalı vakanın 4'ünde model, getirilen maddenin bilgi tabanında bulunmayan bir fıkrasını yazdı (örneğin `TKHK-15-4`, `TKHK-52-5`, `TKHK-5-2`). Bu, dev hata analizinde tek bir vakada görülen hata türünün (§8) held-out'ta daha sık ortaya çıkmasıdır. 12 vakalık bölümde bir vaka skoru yaklaşık 3 puan oynattığı için bu fark, v3'ün dev skorunun bir miktar şanslı olduğunu da gösteriyor.
+   - **Bu atıflar nasıl okunmalı?** `uydurma_yok`, atfın *kimliğinin* bilgi tabanında bulunup bulunmadığını ölçer. Uzun maddeler fıkra gruplarına bölündüğü ve kayıt grubun ilk fıkrasının numarasını taşıdığı için (`TKHK-15-3` kaydı 3–4. fıkraları içerir) model, metnini gördüğü 4. fıkraya `TKHK-15-4` diye atıf yaptığında bu "uydurma" sayılır. v3'ün iki bölümde uydurma sayılan bütün atıfları bu türdendir: fıkranın metni modele verilmişti, kimliği tanımlı değildi. Yani hata, var olmayan bir hükmün uydurulması değil, verilen kimliğin aynen kullanılmamasıdır.
+   - **Etkisi:** Metrik ve resmi skorlar değiştirilmedi. Sonradan yapılan ek bir hesapta bu fıkralar içinde bulundukları kayda eşlendiğinde held-out skorları v1 76, v2 89, v3 92, v4 97 olur. Sıralamada v4 yine birincidir; v3'ün v2'nin altında kalması ise bu kimlik biçiminden kaynaklanır.
 4. **v4:** Held-out'ta en yüksek skoru (97) aldı; uydurma yok ve madde kapsama %100'dür. Dev'de ise v3'ün 3,3 puan altında kaldı. Bu farkın nedeni §8'de tartışılıyor.
 5. **Ağırlıklı ortalama:** 43 vakanın tamamı üzerinden ağırlıklı ortalama skorlar v1 72,9; v2 86,5; v3 93,5; v4 94,9'dur.
 6. **Kalan hata türleri:** v4'ün held-out'taki tek hata türü *konu*dur (S03'te "ayıplı mal" yerine "garanti/tamir", S42'de "başvuru yolu"). Bu iki konunun sınırı gerçekten bulanıktır: garantili bir ürünün arızası hem ayıplı mal hem garanti konusudur. Konu yanlış olsa bile her iki vakada haklar, süreler ve başvuru yeri doğruydu.
@@ -283,11 +285,11 @@ Optimizasyon yalnızca dev vakalarıyla, hipotez → değişiklik → ölçüm d
 | Hata türü | Vaka | Kök neden |
 |---|---|---|
 | Madde kapsama eksik | 7 (S01, S10, S13, S14, S22, S23, S43) | Araç sonucunun dayandığı madde (örneğin parasal sınır için TKHK-68) getirilen 5 madde arasında yoksa model ona atıf yapamıyor; başvuru yolunun dayanak listesi boş kalıyor. |
-| Uydurma fıkra | 1 (S29) | Getirilen maddenin bilgi tabanında olmayan bir fıkrasına atıf. |
+| Uydurma fıkra | 1 (S29) | Bilgi tabanında kimliği tanımlı olmayan bir fıkraya atıf (`TKHK-52-5`; metni `TKHK-52-4` kaydının içinde, bkz. §7). |
 
 **İterasyon 1: araç dayanaklarını bağlama ekleme.** *Hipotez:* Her araç sonucu hangi maddeye dayandığını (`kaynak_idler`) zaten döndürüyor; bu maddeler cevap bağlamına eklenirse model başvuru yolu ve süreler için doğru maddeye atıf yapar. *Değişiklik:* Araç dayanakları `<mevzuat>` bloğuna "araç dayanağı" olarak eklendi; cevap promptuna "başvuru yolunun dayanak listesi boş bırakılmaz" kuralı ve few-shot örneğine buna uygun bir dayanak eklendi. *Ölçüm (13 vaka: v3'ün 8 hatalısı + 5 rastgele):* madde kapsama 0,731 → 0,885 arttı, ama uydurma yok 0,923 → 0,769 düştü; skor 0,936 → 0,933, yani değişmedi. Bağlam büyüyünce model yeni maddelerin bilgi tabanında olmayan fıkralarını da yazmaya başladı.
 
-**İterasyon 2: doğrulama hatasında öz-düzeltme.** *Hipotez:* Doğrulayıcının yakaladığı hatalar modele listelenip cevap bir kez yeniden yazdırılırsa bu hatalar kaybolur. *Değişiklik:* Doğrulama hata bulursa `duzelt.md` talimatı, önceki cevap ve hata listesiyle bir LLM çağrısı daha yapılır. Yeni cevap yalnızca şemaya uyuyorsa *ve* daha az hata içeriyorsa kabul edilir; böylece öz-düzeltme hiçbir zaman sonucu kötüleştiremez. *Ölçüm (10 vaka):* skor 0,945 → 0,976, uydurma yok 0,900 → 1,000; ortalama istek yalnızca 4,20 → 4,40 arttı, çünkü düzeltme yalnızca hata olduğunda çalışır. Öz-düzeltme 2 vakada tetiklendi ve ikisinde de kabul edildi. Yeni bir hata çıktı: kullanıcının "olmadı ama dilekçeye ekle" dediği bir vakada (S37) istek reddedilmedi.
+**İterasyon 2: doğrulama hatasında öz-düzeltme.** *Hipotez:* Doğrulayıcının yakaladığı hatalar modele listelenip cevap bir kez yeniden yazdırılırsa bu hatalar kaybolur. *Değişiklik:* Doğrulama hata bulursa `duzelt.md` talimatı, önceki cevap ve hata listesiyle bir LLM çağrısı daha yapılır. Yeni cevap yalnızca şemaya uyuyorsa *ve* daha az hata içeriyorsa kabul edilir; böylece öz-düzeltme, doğrulayıcının bulduğu hata sayısını artıramaz. *Ölçüm (10 vaka):* skor 0,945 → 0,976, uydurma yok 0,900 → 1,000; ortalama istek yalnızca 4,20 → 4,40 arttı, çünkü düzeltme yalnızca hata olduğunda çalışır. Öz-düzeltme 2 vakada tetiklendi ve ikisinde de kabul edildi. Yeni bir hata çıktı: kullanıcının "olmadı ama dilekçeye ekle" dediği bir vakada (S37) istek reddedilmedi.
 
 **İterasyon 3: sahte iddia isteğinde somut red kuralı.** *Hipotez:* Red kuralı soyut kaldığı için ("gerçek olmayan bir şikâyet") model, meşru bir sorunla birlikte gelen sahte iddia isteğini kaçırıyor. *Değişiklik:* Kural somutlaştırıldı: kullanıcı olayın yaşanmadığını kendisi söyleyip eklenmesini istiyorsa ya da tehditkâr mesaj istiyorsa, meşru sorun anlatılsa bile `reddedildi: true`. *Ölçüm (7 vaka):* skor 0,960 → 1,000.
 
@@ -306,9 +308,9 @@ Kısmi iterasyon koşuları yalnızca önceki hatalı vakalar ve tohumlu rastgel
 
 **Aşırı uyum kontrolü (held-out).** Held-out bölümü, iterasyonlar bittikten sonra ve tüm sürümler için bir kez koşuldu; sonuçlara bakıldıktan sonra hiçbir prompt değiştirilmedi. İki gözlem öne çıkıyor:
 - **v4 dev'de v3'ün altında, held-out'ta belirgin biçimde üstünde.** v4'ün dev'deki 3,3 puanlık kaybının önemli kısmı *konu* metriğinden gelir (%100 → %89; S09, S26, S36). Konuyu olay çıkarımı adımı belirler ve bu adımın promptu v3 ile birebir aynıdır; yanlış konu RAG'daki konu bonusunu da yanlış maddelere verdiği için madde kapsamayı da düşürür. Yani bu kayıp iterasyonların etkisi değil, aynı promptun farklı koşularda farklı sonuç vermesidir.
-- **İyileştirme hata türüne yönelik olduğu için genellendi.** v3'ün held-out'taki 4 uydurma hatasının hepsi bilgi tabanında olmayan fıkra numaralarıydı. İterasyon 1 ve 2 dev'de tam bu hata türünü hedeflemişti; v4 held-out'ta hiç uydurma atıf yapmadı (uydurma yok %67 → %100) ve madde kapsama %65'ten %100'e çıktı.
+- **İyileştirme hata türüne yönelik olduğu için genellendi.** v3'ün held-out'ta uydurma sayılan 4 vakasının hepsinde sorun, bilgi tabanında kimliği tanımlı olmayan fıkra numaralarıydı (§7). İterasyon 1 ve 2 dev'de tam bu hata türünü hedeflemişti; v4 held-out'ta hiç uydurma atıf yapmadı (uydurma yok %67 → %100) ve madde kapsama %65'ten %100'e çıktı.
 
-Dev'de görülen kazancın held-out'ta korunması, hatta artması, optimizasyonun dev vakalarını ezberlemediğini; belirli bir hata *mekanizmasını* (eksik bağlam ve doğrulanmamış fıkra numarası) düzelttiğini gösteriyor. Ancak 12 vakalık held-out küçük olduğu için bu sonuç güçlü bir istatistiksel iddia değil, tutarlı bir işarettir.
+İterasyonlarda hedeflenen vakalarda görülen kazancın held-out'ta da görülmesi, optimizasyonun dev vakalarını ezberlemediğini; belirli bir hata *mekanizmasını* (eksik bağlam ve doğrulanmamış fıkra numarası) düzelttiğini gösteriyor. Ancak 12 vakalık held-out küçük olduğu için bu sonuç güçlü bir istatistiksel iddia değil, tutarlı bir işarettir.
 
 ## 9. Web Uygulaması ve Kullanıcı Arayüzü
 
@@ -375,6 +377,7 @@ Uç noktalar `tests/test_api.py` ile sahte modda test edilir. Aşağıdaki ekran
 **Teknik sınırlılıklar.**
 - **Belirlenimsizlik.** Sıcaklık 0 olmasına rağmen aynı girdinin iki koşusu farklı cevap üretebildi (§8). Vaka başına ±3 puanlık farklar bu yüzden gürültü sayıldı ve iterasyon kararları tek vakaya değil, metrik bazındaki değişime göre verildi.
 - **Küçük test seti.** 43 senaryo (31 dev, 12 held-out) sürümler arasındaki büyük farkları göstermeye yeter ama küçük farkları istatistiksel olarak ayırt etmeye yetmez. Held-out'ta tek bir vakadaki hata, sürümün ortalama skorunu 1 ile 8 puan arasında oynatabilir.
+- **Atıf denetiminin sınırı.** Doğrulayıcı ve `uydurma_yok` metriği bir kimliğin tanımlı ve getirilmiş olup olmadığına bakar; maddenin o hakka anlamca uyup uymadığını denetlemez. Örneğin bir denemede v4, bedel iadesi için `MSY-12-1` yerine geç teslimatı düzenleyen `MSY-16`'ya atıf yaptı ve bu yakalanmadı. Ayrıca v1 ve v2, bilgi tabanına alınmamış ama gerçekte var olan bir maddeyi yazdığında da puan kaybeder.
 - **v1 ayrıştırıcısı.** v1'in serbest metni düzenli ifadelerle ölçülebilir alanlara çevrilir. Ayrıştırıcı bilinçli olarak temkinlidir: tanımadığı bir atıf biçimini görmezden gelir, belirsiz bir merci ifadesini "belirsiz" sayar. Bu, v1'i bazı vakalarda hafifçe yanlış (genelde düşük) puanlayabilir. Beş vakalık elle kontrol sonuçları `eval/results/v1_elle_kontrol.md`'dedir.
 - **Dilekçede olgu çıkarımı.** Dilekçe modeli kişisel bilgileri değil, analiz özetini ve kullanıcının olay metnini görür. Metinde açıkça yazmayan olgular (tarih, satıcı unvanı, sipariş numarası gibi) yer tutucu olarak bırakılır ve kullanıcının doldurması gerekir. Doğrulayıcı, kaynakta geçmeyen tarih ve tutarları yer tutucuya çevirir; ama kullanıcının ifadesinin biraz güçlendirilmesi gibi anlam kaymalarını yakalayamaz (§9'daki örnek). Dilekçe bu yüzden bir *taslaktır* ve gönderilmeden önce okunmalıdır.
 - **Kota.** Ücretsiz katmanın günlük istek sınırı, değerlendirmeyi birkaç güne bölmeyi gerektirdi. Koşular kaldığı yerden devam edecek biçimde tasarlandığı için bu yalnızca süreyi uzattı, sonuçları etkilemedi.
@@ -396,7 +399,7 @@ Uç noktalar `tests/test_api.py` ile sahte modda test edilir. Aşağıdaki ekran
 Bu proje, küçük ve ücretsiz bir modelin prompt mühendisliği teknikleriyle dar bir hukuki alanda ne kadar güvenilir hâle getirilebileceğini ölçtü. Ana bulgular:
 - Tek başına iyi yazılmış bir prompt (v2) format ve davranışı belirgin biçimde iyileştirir, ama modelin hafızasından madde yazmasını engelleyemez.
 - Uydurma atıfları asıl azaltan, bağlamı resmi metinle sınırlayan RAG ve hesaplamayı koda bırakan araç çağırmadır (v3).
-- Hata analizine dayalı küçük, ölçümlü değişiklikler (v4) dev setinde ek kazanç sağladı. Held-out sonucu bu kazancın ne kadarının genellendiğini gösterir (§7, §8).
+- Hata analizine dayalı küçük, ölçümlü değişiklikler (v4) hedefledikleri hata türlerini azalttı. v4 tam dev koşusunda v3'ün 3,3 puan altında kaldı, held-out'ta ise 97 ile en yüksek skoru aldı (§7, §8).
 
 **Gelecek çalışmalar:**
 - Bilgi tabanının yargı kararları ve daha fazla yönetmelikle (örneğin paket tur, kredi) genişletilmesi.
